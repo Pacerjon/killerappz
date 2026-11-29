@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28T13:56:26.331351+00:00",
+ "generated": "2026-11-29T13:54:10.180231+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0076R6MVQ-2026-11-29",
+   "store": "amazon",
+   "asin": "B0076R6MVQ",
+   "ebay_item_id": null,
+   "board": "gifts",
+   "category": "APPAREL",
+   "title": "47% Off Columbia Steens Mountain 2.0 Fleece Jacket - $34.50",
+   "summary": "Columbia's Steens Mountain 2.0 is a soft, warm full-zip fleece for layering, with zippered side pockets and a classic fit. $34.50 vs $65 list, 47% off on a Cyber Monday deal.",
+   "price": 34.5,
+   "list_price": 65.0,
+   "pct_off": 47.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41gvAlcoEhL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0076R6MVQ?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0076R6MVQ.html?src=app",
+   "price_checked": "2026-11-29T08:52:00-05:00",
+   "posted": "2026-11-29T13:54:10.121178+00:00",
+   "app_category": null
+  },
   {
    "id": "B000TTSXNI-2026-11-28",
    "store": "amazon",
@@ -470,27 +491,6 @@
    "page": "https://killerappz.dev/deals/B0FQFB8FMG.html?src=app",
    "price_checked": "2026-11-16T07:19:00-05:00",
    "posted": "2026-11-16T12:19:37.749134+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0DYK1ZH2D-2026-11-15",
-   "store": "amazon",
-   "asin": "B0DYK1ZH2D",
-   "ebay_item_id": null,
-   "board": "gifts",
-   "category": "TOYS",
-   "title": "20% Off CATAN Board Game 6th Edition - $39.99",
-   "summary": "CATAN 6th Edition, the classic trade-and-build strategy game for 3-4 players ages 10+. $39.99 vs $49.99 list (20% off), sold by Amazon.com. A solid game night or holiday gift.",
-   "price": 39.99,
-   "list_price": 49.99,
-   "pct_off": 20.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/519S9T-hHyL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0DYK1ZH2D?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0DYK1ZH2D.html?src=app",
-   "price_checked": "2026-11-15T07:15:00-05:00",
-   "posted": "2026-11-15T12:15:56.479024+00:00",
    "app_category": null
   }
  ]
