@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-30T12:18:37.202872+00:00",
+ "generated": "2026-12-01T12:17:48.730171+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0GKBFFRBW-2026-12-01",
+   "store": "amazon",
+   "asin": "B0GKBFFRBW",
+   "ebay_item_id": null,
+   "board": "gifts",
+   "category": "TOYS",
+   "title": "25% Off Ticket to Ride Europe Board Game (2026 Refresh) - $37.49",
+   "summary": "Ticket to Ride Europe, the classic train route strategy game for 2 to 5 players, ages 8+. $37.49 vs $49.99 list, a solid pick for holiday family game night.",
+   "price": 37.49,
+   "list_price": 49.99,
+   "pct_off": 25.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41Ud-EfVC8L._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0GKBFFRBW?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0GKBFFRBW.html?src=app",
+   "price_checked": "2026-12-01T07:17:00-05:00",
+   "posted": "2026-12-01T12:17:48.662364+00:00",
+   "app_category": null
+  },
   {
    "id": "B0DZ2SK7T2-2026-11-30",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B003OAJGJO.html?src=app",
    "price_checked": "2026-11-17T07:18:00-05:00",
    "posted": "2026-11-17T12:19:37.658405+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0FQFB8FMG-2026-11-16",
-   "store": "amazon",
-   "asin": "B0FQFB8FMG",
-   "ebay_item_id": null,
-   "board": "tech",
-   "category": "AUDIO",
-   "title": "28% Off Apple AirPods Pro 3 Wireless Earbuds - $179.99",
-   "summary": "Apple AirPods Pro 3 with active noise cancellation, spatial audio, heart rate sensing and USB-C charging. $179.99 vs $249.00 list, 28% off, sold by Amazon.",
-   "price": 179.99,
-   "list_price": 249.0,
-   "pct_off": 28.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/218Mmzk0EaL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0FQFB8FMG?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0FQFB8FMG.html?src=app",
-   "price_checked": "2026-11-16T07:19:00-05:00",
-   "posted": "2026-11-16T12:19:37.749134+00:00",
    "app_category": null
   }
  ]
