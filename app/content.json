@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-09",
+ "updated": "2026-12-01",
  "packs": [
   {
    "id": "halloween-movies",
@@ -916,6 +916,10 @@
     {
      "title": "Deck the Halls",
      "year": "2006"
+    },
+    {
+     "title": "Ebenezer",
+     "year": "2026"
     }
    ],
    "question": "Which Christmas movie is better?"
@@ -1063,6 +1067,14 @@
     {
      "title": "Christmas Waltz",
      "year": "2020"
+    },
+    {
+     "title": "Forgotten Holiday",
+     "year": "2026"
+    },
+    {
+     "title": "Holiday Touchdown: A Bears Love Story",
+     "year": "2026"
     }
    ],
    "question": "Which Hallmark Christmas movie is better?"
@@ -3988,11 +4000,6 @@
     "year": "2024"
    },
    {
-    "title": "Ultimate Spider-Man",
-    "byline": "Jonathan Hickman",
-    "year": "2024"
-   },
-   {
     "title": "Absolute Wonder Woman",
     "byline": "Kelly Thompson",
     "year": "2024"
@@ -4003,24 +4010,29 @@
     "year": "2024"
    },
    {
+    "title": "Batman",
+    "byline": "Matt Fraction",
+    "year": "2025"
+   },
+   {
+    "title": "Amazing Spider-Man",
+    "byline": "Joe Kelly",
+    "year": "2025"
+   },
+   {
+    "title": "Absolute Flash",
+    "byline": "Jeff Lemire",
+    "year": "2025"
+   },
+   {
+    "title": "Absolute Green Lantern",
+    "byline": "Al Ewing",
+    "year": "2025"
+   },
+   {
     "title": "Transformers",
     "byline": "Daniel Warren Johnson",
     "year": "2023"
-   },
-   {
-    "title": "Ultimate X-Men",
-    "byline": "Peach Momoko",
-    "year": "2024"
-   },
-   {
-    "title": "Saga",
-    "byline": "Brian K. Vaughan",
-    "year": "2012"
-   },
-   {
-    "title": "Invincible",
-    "byline": "Robert Kirkman",
-    "year": "2003"
    }
   ]
  }
