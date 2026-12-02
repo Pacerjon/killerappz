@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-02",
+  "deal": {
+    "title": "Golf rangefinders with slope",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/s?k=golf+rangefinder+with+slope&tag=listworthy-app-20",
+    "category": "Accessories"
+  },
+  "article": {
+    "title": "Fill your wedge gaps",
+    "summary": "Why a 20-yard hole between wedges costs strokes, and three ways to fix it.",
+    "url": "https://killerappz.dev/scratchpad/wedge-gaps.html",
+    "minutes": 3
+  },
+  "picks": [
+    {
+      "title": "Alignment sticks",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/s?k=golf+alignment+sticks&tag=listworthy-app-20",
+      "category": "Training aids"
+    },
+    {
+      "title": "Putting mirror",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/s?k=golf+putting+alignment+mirror&tag=listworthy-app-20",
+      "category": "Training aids"
+    },
+    {
+      "title": "Impact tape and face spray",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/s?k=golf+impact+tape&tag=listworthy-app-20",
+      "category": "Training aids"
+    },
+    {
+      "title": "Yardage book and scorecard holders",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/s?k=golf+yardage+book+cover+scorecard+holder&tag=listworthy-app-20",
+      "category": "Accessories"
+    },
+    {
+      "title": "Golf pencils",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/s?k=golf+pencils&tag=listworthy-app-20",
+      "category": "Accessories"
+    },
+    {
+      "title": "Used wedges",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+wedge&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs"
+    },
+    {
+      "title": "Used hybrids",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+hybrid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs"
+    },
+    {
+      "title": "Rain gloves",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/s?k=golf+rain+gloves&tag=listworthy-app-20",
+      "category": "Apparel"
+    },
+    {
+      "title": "Golf rain jackets",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+rain+jacket&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Apparel"
+    }
+  ]
+}
