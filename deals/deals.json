@@ -978,5 +978,25 @@
   "price_checked": "2026-12-02T07:16:00-05:00",
   "date": "2026-12-02T12:17:14.384454+00:00",
   "pubDate": "Wed, 02 Dec 2026 12:17:14 +0000"
+ },
+ {
+  "board": "home",
+  "asin": "ebay-278178839832",
+  "store": "ebay",
+  "title": "72% Off Dyson V9 Motorbar Cordless Vacuum (Certified Refurbished) - $170",
+  "description": "Certified refurbished Dyson V9 Motorbar cordless stick vacuum sold by the Official Dyson Store on eBay. $169.99 vs $599.99 list, with a 2-year warranty and free shipping and returns. #eBayDeals #CommissionsEarned",
+  "link": "https://www.ebay.com/itm/278178839832?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=site&toolid=10001&mkevt=1",
+  "image": "https://i.ebayimg.com/images/g/vxwAAeSwuItq~OcN/s-l1600.jpg",
+  "social": "\u26a1[HOME] 72% off - Dyson V9 Motorbar Cordless Vacuum (eBay)\n$169.99 (Was $599.99) - Certified Refurbished\nhttps://killerappz.dev/deals/ebay-278178839832.html?src=social\n#eBayDeals #CommissionsEarned",
+  "social_link": "https://killerappz.dev/deals/ebay-278178839832.html?src=social",
+  "price": 169.99,
+  "list_price": 599.99,
+  "pct_off": 72.0,
+  "category": "HOME",
+  "coupon": false,
+  "condition": "Certified Refurbished",
+  "price_checked": "2026-12-02T07:17:00-05:00",
+  "date": "2026-12-02T12:17:50.178350+00:00",
+  "pubDate": "Wed, 02 Dec 2026 12:17:50 +0000"
  }
 ]

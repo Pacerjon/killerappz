@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-02T12:17:14.435323+00:00",
+ "generated": "2026-12-02T12:17:50.206580+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "ebay-278178839832-2026-12-02",
+   "store": "ebay",
+   "asin": null,
+   "ebay_item_id": "278178839832",
+   "board": "home",
+   "category": "HOME",
+   "title": "72% Off Dyson V9 Motorbar Cordless Vacuum (Certified Refurbished) - $170",
+   "summary": "Certified refurbished Dyson V9 Motorbar cordless stick vacuum sold by the Official Dyson Store on eBay. $169.99 vs $599.99 list, with a 2-year warranty and free shipping and returns.",
+   "price": 169.99,
+   "list_price": 599.99,
+   "pct_off": 72.0,
+   "coupon": false,
+   "condition": "Certified Refurbished",
+   "image": "https://i.ebayimg.com/images/g/vxwAAeSwuItq~OcN/s-l1600.jpg",
+   "url": "https://www.ebay.com/itm/278178839832?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=app&toolid=10001&mkevt=1",
+   "page": "https://killerappz.dev/deals/ebay-278178839832.html?src=app",
+   "price_checked": "2026-12-02T07:17:00-05:00",
+   "posted": "2026-12-02T12:17:50.178350+00:00",
+   "app_category": null
+  },
   {
    "id": "B0B89P16MC-2026-12-02",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/ebay-257230569576.html?src=app",
    "price_checked": "2026-11-18T07:18:00-05:00",
    "posted": "2026-11-18T12:18:42.643832+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0BV17VLYG-2026-11-18",
-   "store": "amazon",
-   "asin": "B0BV17VLYG",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "TOOLS",
-   "title": "45% Off DEWALT 20V MAX Impact Driver Kit - $98.99",
-   "summary": "DEWALT 20V MAX brushless impact driver (DCF787D1) with 2Ah battery, charger and belt hook. $98.99 vs $179.00 list, 45% off.",
-   "price": 98.99,
-   "list_price": 179.0,
-   "pct_off": 45.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41oQqwmQFOL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0BV17VLYG?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0BV17VLYG.html?src=app",
-   "price_checked": "2026-11-18T07:16:00-05:00",
-   "posted": "2026-11-18T12:17:28.561344+00:00",
    "app_category": null
   }
  ]
