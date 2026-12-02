@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-01T12:17:48.730171+00:00",
+ "generated": "2026-12-02T12:17:14.435323+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0B89P16MC-2026-12-02",
+   "store": "amazon",
+   "asin": "B0B89P16MC",
+   "ebay_item_id": null,
+   "board": "home",
+   "category": "BEAUTY",
+   "title": "43% Off Shark FlexStyle Air Multi-Styler & Hair Dryer - $199",
+   "summary": "Shark FlexStyle HD430 is a hair dryer and air multi-styler in one, with curling attachments and low-heat drying. $199 vs $349.99 list, 43% off.",
+   "price": 199.0,
+   "list_price": 349.99,
+   "pct_off": 43.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/31ZqPrlwxbL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0B89P16MC?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0B89P16MC.html?src=app",
+   "price_checked": "2026-12-02T07:16:00-05:00",
+   "posted": "2026-12-02T12:17:14.384454+00:00",
+   "app_category": null
+  },
   {
    "id": "B0GKBFFRBW-2026-12-01",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B0BV17VLYG.html?src=app",
    "price_checked": "2026-11-18T07:16:00-05:00",
    "posted": "2026-11-18T12:17:28.561344+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B003OAJGJO-2026-11-17",
-   "store": "amazon",
-   "asin": "B003OAJGJO",
-   "ebay_item_id": null,
-   "board": "kitchen",
-   "category": "KITCHEN",
-   "title": "47% Off Crock-Pot 7-Quart Oval Slow Cooker - $31.99",
-   "summary": "Crock-Pot 7-quart oval manual slow cooker with high/low and warm settings, removable stoneware, serves 8+ people. $31.99 vs $59.99 list, 47% off.",
-   "price": 31.99,
-   "list_price": 59.99,
-   "pct_off": 47.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41MUu-B3xIL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B003OAJGJO?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B003OAJGJO.html?src=app",
-   "price_checked": "2026-11-17T07:18:00-05:00",
-   "posted": "2026-11-17T12:19:37.658405+00:00",
    "app_category": null
   }
  ]
