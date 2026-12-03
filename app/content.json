@@ -3088,6 +3088,478 @@
     }
    ],
    "question": "Which movie is better?"
+  },
+  {
+   "id": "best-of-2026-movies",
+   "title": "Best Movies of 2026",
+   "emoji": "🏆",
+   "category": "movies",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 movie is better?",
+   "critics": {
+    "sources": [
+     "Sight and Sound",
+     "Rolling Stone",
+     "Dazed",
+     "Exclaim!",
+     "The Irish Times",
+     "Cahiers du Cinéma"
+    ],
+    "listCount": 6
+   },
+   "items": [
+    {
+     "title": "You Can See Everything",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "The Invite",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "Possible Love",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "All of a Sudden",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "The Odyssey",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Teenage Sex and Death at Camp Miasma",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Club Kid",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Resident Evil",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "La Gradiva",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Blue Heron",
+     "year": "2025",
+     "lists": 3
+    },
+    {
+     "title": "Obsession",
+     "year": "2025",
+     "lists": 3
+    },
+    {
+     "title": "Once Upon a Time in Harlem",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Fatherland",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "The Unknown",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Paper Tiger",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "The Drama",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Backrooms",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Tender Loving Care",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Naza",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Hope",
+     "year": "2026",
+     "lists": 2
+    }
+   ]
+  },
+  {
+   "id": "best-of-2026-tv",
+   "title": "Best TV Shows of 2026",
+   "emoji": "📺",
+   "category": "tv",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 show is better?",
+   "critics": {
+    "sources": [
+     "TV Guide",
+     "Time",
+     "TVLine"
+    ],
+    "listCount": 3
+   },
+   "items": [
+    {
+     "title": "Industry",
+     "year": "2020",
+     "lists": 3
+    },
+    {
+     "title": "Adults",
+     "year": "2025",
+     "lists": 3
+    },
+    {
+     "title": "The Lowdown",
+     "year": "2025",
+     "lists": 2
+    },
+    {
+     "title": "Interview with the Vampire",
+     "year": "2022",
+     "lists": 2
+    },
+    {
+     "title": "The Fall and Rise of Reggie Dinkins",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Widow's Bay",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "The Pitt",
+     "year": "2025",
+     "lists": 2
+    },
+    {
+     "title": "Beef",
+     "year": "2023",
+     "lists": 2
+    },
+    {
+     "title": "Furious",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Sterling Point",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Margo's Got Money Troubles",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Half Man",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Riot Women",
+     "year": "2025",
+     "lists": 1
+    },
+    {
+     "title": "Spider-Noir",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "It Gets Worse",
+     "year": "2026",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "id": "best-of-2026-games",
+   "title": "Best Games of 2026",
+   "emoji": "🎮",
+   "category": "games",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 game is better?",
+   "critics": {
+    "sources": [
+     "Time",
+     "Associated Press",
+     "The Game Awards"
+    ],
+    "listCount": 3
+   },
+   "items": [
+    {
+     "title": "Grand Theft Auto VI",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Resident Evil Requiem",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Control Resonant",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "The Blood of Dawnwalker",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "007 First Light",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Cairn",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Star Wars Zero Company",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "The Legend of Zelda: Ocarina of Time",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Phantom Blade Zero",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Mina the Hollower",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Castlevania: Belmont's Curse",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Pragmata",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Marvel Tōkon: Fighting Souls",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Crimson Desert",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Zero Parades: For Dead Spies",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Marvel's Wolverine",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "LEGO Batman: Legacy of the Dark Knight",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Pokémon Pokopia",
+     "year": "2026",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "id": "best-of-2026-books",
+   "title": "Best Books of 2026",
+   "emoji": "📚",
+   "category": "books",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 book is better?",
+   "critics": {
+    "sources": [
+     "Amazon Editors",
+     "Publishers Weekly",
+     "Barnes & Noble",
+     "Time",
+     "New York Public Library",
+     "Electric Literature",
+     "Book Riot"
+    ],
+    "listCount": 7
+   },
+   "items": [
+    {
+     "title": "The Disappearers",
+     "byline": "Marlon James",
+     "year": "2026",
+     "lists": 7
+    },
+    {
+     "title": "London Falling",
+     "byline": "Patrick Radden Keefe",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "John of John",
+     "byline": "Douglas Stuart",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "Public Access Afterworld",
+     "byline": "Jane Schoenbrun",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Cool Machine",
+     "byline": "Colson Whitehead",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Mazywood",
+     "byline": "Tananarive Due",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Transcription",
+     "byline": "Ben Lerner",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Kin",
+     "byline": "Tayari Jones",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Fruit Fly",
+     "byline": "Josh Silver",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Yesteryear",
+     "byline": "Caro Claire Burke",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Exit Party",
+     "byline": "Emily St. John Mandel",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Good People",
+     "byline": "Patmeena Sabit",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "On Morrison",
+     "byline": "Namwali Serpell",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "The Rise and Fall of the Artificial State",
+     "byline": "Jill Lepore",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Strangers",
+     "byline": "Belle Burden",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Bad Words",
+     "byline": "Ríoghnach Robinson",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "The True Confessions of First Lady Freeman",
+     "byline": "Deesha Philyaw",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Something Followed Us Home",
+     "byline": "Cynthia Pelayo",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Heartstopper, Volume 6",
+     "byline": "Alice Oseman",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "The Vanishing Family",
+     "byline": "Robert Kolker",
+     "year": "2026",
+     "lists": 2
+    }
+   ]
   }
  ],
  "templates": {
