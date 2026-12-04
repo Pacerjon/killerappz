@@ -14,6 +14,36 @@
   },
   "picks": [
     {
+      "title": "Used drivers",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+driver&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs"
+    },
+    {
+      "title": "Used fairway woods",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+fairway+wood&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs"
+    },
+    {
+      "title": "Used iron sets",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+iron+set&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs"
+    },
+    {
+      "title": "Used wedges",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+wedge&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs"
+    },
+    {
+      "title": "Used hybrids",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+hybrid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs"
+    },
+    {
       "title": "Alignment sticks",
       "store": "Amazon",
       "url": "https://www.amazon.com/s?k=golf+alignment+sticks&tag=scratchpadgolf-app-20",
@@ -44,18 +74,6 @@
       "category": "Accessories"
     },
     {
-      "title": "Used wedges",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+wedge&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-      "category": "Clubs"
-    },
-    {
-      "title": "Used hybrids",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+hybrid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-      "category": "Clubs"
-    },
-    {
       "title": "Rain gloves",
       "store": "Amazon",
       "url": "https://www.amazon.com/s?k=golf+rain+gloves&tag=scratchpadgolf-app-20",
@@ -63,8 +81,8 @@
     },
     {
       "title": "Golf rain jackets",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+rain+jacket&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/s?k=golf+rain+jacket&tag=scratchpadgolf-app-20",
       "category": "Apparel"
     }
   ]
