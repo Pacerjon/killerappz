@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-03T12:16:39.231562+00:00",
+ "generated": "2026-12-04T12:16:21.614265+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0DZHR44J9-2026-12-04",
+   "store": "amazon",
+   "asin": "B0DZHR44J9",
+   "ebay_item_id": null,
+   "board": "tech",
+   "category": "AUDIO",
+   "title": "53% Off Bose QuietComfort Noise Cancelling Headphones - $167",
+   "summary": "Bose QuietComfort over-ear Bluetooth headphones in Twilight Blue with active noise cancelling, Quiet and Aware modes, and up to 24 hours of playtime. $167 vs $359 list, a limited time deal.",
+   "price": 167.0,
+   "list_price": 359.0,
+   "pct_off": 53.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/319BtflWTuL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0DZHR44J9?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0DZHR44J9.html?src=app",
+   "price_checked": "2026-12-04T07:14:00-05:00",
+   "posted": "2026-12-04T12:16:21.541482+00:00",
+   "app_category": null
+  },
   {
    "id": "B0CSZ7WBYW-2026-12-03",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B014TBYTES.html?src=app",
    "price_checked": "2026-11-20T07:16:00-05:00",
    "posted": "2026-11-20T12:17:08.506832+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0DWX69JVG-2026-11-19",
-   "store": "amazon",
-   "asin": "B0DWX69JVG",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "HOME",
-   "title": "44% Off roborock Q7 M5+ Robot Vacuum and Mop - $199.99",
-   "summary": "Self-emptying robot vacuum and mop with 10000Pa suction, LiDAR navigation and anti-tangle brushes for pet hair. $199.99 vs $359.99 list, 44% off.",
-   "price": 199.99,
-   "list_price": 359.99,
-   "pct_off": 44.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/418QVNeplbL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0DWX69JVG?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0DWX69JVG.html?src=app",
-   "price_checked": "2026-11-19T07:16:00-05:00",
-   "posted": "2026-11-19T12:16:40.097028+00:00",
    "app_category": null
   }
  ]
