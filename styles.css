@@ -497,3 +497,18 @@ h3 { font-size: 1.25rem; margin: 0 0 .35em; }
 .sp-new li { margin-bottom: .55em; }
 .sp-also { max-width: 760px; margin: 14px auto 0; color: var(--muted); font-size: .95rem; }
 @media (max-width: 640px) { .sp-shots img { width: 180px; } .sp-shots figcaption { max-width: 180px; } }
+
+/* ---------- Home hero: both apps ---------- */
+.hero-apps { display: grid; gap: 16px; max-width: 340px; margin-left: auto; }
+.hero-app { display: flex; gap: 16px; align-items: center; color: var(--ink); padding: 20px 22px; }
+.hero-app:hover { color: var(--ink); transform: translateY(-2px); }
+.hero-app .appicon { flex: none; margin: 0; }
+.hero-app h3 { margin: 0 0 4px; color: var(--accent); }
+.hero-app p { margin: 0; color: var(--ink-soft); }
+@media (max-width: 860px) { .hero-apps { margin: 0 auto; width: 100%; } }
+.support-pick { margin-top: 26px; max-width: 720px; }
+.support-head { display: flex; align-items: center; gap: 14px; margin: 8px 0 22px; }
+.support-head h2 { margin: 0; flex: 1; color: var(--accent); }
+.support-head .appicon { margin: 0; flex: none; }
+.support-head .btn { padding: 9px 16px; font-size: .92rem; }
+#listworthy, #scratchpad { scroll-margin-top: 80px; }
