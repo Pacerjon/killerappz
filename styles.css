@@ -512,4 +512,4 @@ h3 { font-size: 1.25rem; margin: 0 0 .35em; }
 .support-head .appicon { margin: 0; flex: none; }
 .support-head .btn { padding: 9px 16px; font-size: .92rem; }
 #listworthy, #scratchpad { scroll-margin-top: 80px; }
-img.mark { display: block; width: 30px; height: 30px; border-radius: 8px; box-shadow: var(--shadow); }
+img.mark { display: block; width: 36px; height: 36px; border-radius: 9px; box-shadow: var(--shadow); }
