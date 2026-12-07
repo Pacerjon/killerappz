@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-07T11:37:58.308608+00:00",
+ "generated": "2026-12-07T12:16:32.084405+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0C3TGRLLM-2026-12-07",
+   "store": "amazon",
+   "asin": "B0C3TGRLLM",
+   "ebay_item_id": null,
+   "board": "home",
+   "category": "TOOLS",
+   "title": "45% Off DEWALT 20V MAX Cordless Drill Driver Kit - $99",
+   "summary": "DEWALT 20V MAX cordless drill driver kit (DCD777D1) with brushless motor, 2.0 Ah battery and charger, plus a 3 year limited warranty. $99 vs $179 list, 45% off, sold by Amazon.com.",
+   "price": 99.0,
+   "list_price": 179.0,
+   "pct_off": 45.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41B-BDgzOgL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0C3TGRLLM?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0C3TGRLLM.html?src=app",
+   "price_checked": "2026-12-07T07:15:00-05:00",
+   "posted": "2026-12-07T12:16:32.012575+00:00",
+   "app_category": null
+  },
   {
    "id": "B09JXWP8N1-2026-12-07",
    "store": "amazon",
