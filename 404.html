@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | KillerAppz Labz</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/assets/killerappz-mark.svg?v=3">
+  <link rel="apple-touch-icon" href="/assets/killerappz-mark-180.png?v=3">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .lost { text-align: center; padding: 72px 0 96px; }
+    .lost .fang { width: 200px; height: 200px; border-radius: 46px; box-shadow: 0 24px 50px rgba(11,13,22,.28); margin: 0 auto 30px; display: block; animation: bob 3.2s ease-in-out infinite; }
+    .lost h1 { margin: 10px 0 14px; }
+    .lost .lead { max-width: 560px; margin: 0 auto 28px; }
+    .lost .cta-row { justify-content: center; }
+    .lost .sig { margin-top: 34px; color: var(--muted); font-size: .95rem; }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @media (prefers-reduced-motion: reduce) { .lost .fang { animation: none; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><img class="mark" src="/assets/killerappz-mark.svg" alt="" width="36" height="36"> KillerAppz Labz</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      <nav class="nav-links" id="nav">
+        <a href="/">Home</a>
+        <a href="/listworthy.html">Listworthy</a>
+        <a href="/scratchpad/">Scratch Pad</a>
+        <a href="/affiliate.html">Recommends</a>
+        <a href="/deals/">Deals</a>
+        <a href="/support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="lost">
+    <div class="container">
+      <img class="fang" src="/assets/killerappz-logo.svg" alt="Fang, the KillerAppz Labz mascot">
+      <span class="eyebrow">Error 404</span>
+      <h1>The Count couldn't find that page.</h1>
+      <p class="lead">Count Appula searched every tile on the grid. Nothing. The link may be old, or the page moved. Fang suggests one of these instead.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/">Home</a>
+        <a class="btn btn-ghost" href="/listworthy.html">Listworthy</a>
+        <a class="btn btn-ghost" href="/scratchpad/">Scratch Pad</a>
+        <a class="btn btn-ghost" href="/support.html">Support</a>
+      </div>
+      <p class="sig">Think a link is broken? Tell us at <a href="mailto:killerappz_support@icloud.com?subject=Broken%20link">killerappz_support@icloud.com</a>.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-small">© <span id="yr"></span> KillerAppz.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
