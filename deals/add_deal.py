@@ -66,7 +66,7 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
   <header class="site-header"><div class="container nav">
-    <a class="brand" href="../index.html"><img class="mark" src="../assets/killerappz-mark.svg" alt="" width="36" height="36"> KillerAppz</a>
+    <a class="brand" href="../index.html"><img class="mark" src="../assets/killerappz-mark.svg" alt="" width="36" height="36"> KillerAppz Labz</a>
     <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button><nav class="nav-links" id="nav"><a href="../index.html">Home</a><a href="../listworthy.html">Listworthy</a><a href="../scratchpad/">Scratch Pad</a><a href="../affiliate.html">Recommends</a><a href="index.html" class="active">Deals</a><a href="../support.html">Support</a></nav>
   </div></header>
   <main class="deal">
@@ -136,7 +136,7 @@ def write_index(deals):
 <title>Daily Amazon Deals | Listworthy</title>
 <meta name="description" content="Hand-picked Amazon deals, updated daily.">
 <link rel="icon" type="image/png" href="../assets/appicon.png"><link rel="stylesheet" href="../styles.css"></head>
-<body><header class="site-header"><div class="container nav"><a class="brand" href="../index.html"><img class="mark" src="../assets/killerappz-mark.svg" alt="" width="36" height="36"> KillerAppz</a>
+<body><header class="site-header"><div class="container nav"><a class="brand" href="../index.html"><img class="mark" src="../assets/killerappz-mark.svg" alt="" width="36" height="36"> KillerAppz Labz</a>
 <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button><nav class="nav-links" id="nav"><a href="../index.html">Home</a><a href="../listworthy.html">Listworthy</a><a href="../scratchpad/">Scratch Pad</a><a href="../affiliate.html">Recommends</a><a href="index.html" class="active">Deals</a><a href="../support.html">Support</a></nav></div></header>
 <section><div class="container"><div class="center" style="margin-bottom:30px"><span class="eyebrow">Updated daily</span><h2>Listworthy Daily Deals</h2>
 <p>Hand-picked Amazon and eBay deals on brands worth buying. As an Amazon Associate and eBay Partner Network affiliate, I earn from qualifying purchases.</p></div>
