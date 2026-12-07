@@ -1,15 +1,16 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "deal": {
-    "title": "Clicgear Model 4.0 Push Cart, used and new on eBay",
-    "store": "eBay",
-    "url": "https://www.ebay.com/sch/i.html?_nkw=Clicgear+Model+4.0+push+cart&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "title": "Callaway 300 Pro Slope Laser Rangefinder with Pin Lock",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B01KP195PY?tag=scratchpadgolf-app-20",
+    "imageURL": "https://m.media-amazon.com/images/I/41KUI4Uu1tL._SL500_.jpg",
     "category": "Accessories"
   },
   "article": {
-    "title": "Fill your wedge gaps",
-    "summary": "Why a 20-yard hole between wedges costs strokes, and three ways to fix it.",
-    "url": "https://killerappz.dev/scratchpad/wedge-gaps.html",
+    "title": "Lag putts: pace beats line",
+    "summary": "Why speed matters more than line on long putts, plus a ladder drill to cut three-putts.",
+    "url": "https://killerappz.dev/scratchpad/tips/lag-putting-pace",
     "minutes": 3
   },
   "picks": [
@@ -32,58 +33,46 @@
       "category": "Clubs"
     },
     {
-      "title": "Used wedges",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+wedge&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "title": "Cleveland RTZ 56 Degree Sand Wedge",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DR39YPQR?tag=scratchpadgolf-app-20",
       "category": "Clubs"
     },
     {
-      "title": "Used hybrids",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+hybrid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "title": "Cobra Tour Trusty Wedge Set, 52/56/60",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0G2PV653H?tag=scratchpadgolf-app-20",
       "category": "Clubs"
     },
     {
-      "title": "Alignment sticks",
+      "title": "PuttOUT Medium Putting Mat, 7.9 ft",
       "store": "Amazon",
-      "url": "https://www.amazon.com/s?k=golf+alignment+sticks&tag=scratchpadgolf-app-20",
+      "url": "https://www.amazon.com/dp/B0777137V2?tag=scratchpadgolf-app-20",
       "category": "Training aids"
     },
     {
-      "title": "Putting mirror",
+      "title": "PUTT-A-BOUT Par Three Putting Green, 9 x 3 ft",
       "store": "Amazon",
-      "url": "https://www.amazon.com/s?k=golf+putting+alignment+mirror&tag=scratchpadgolf-app-20",
+      "url": "https://www.amazon.com/dp/B001B6CH0S?tag=scratchpadgolf-app-20",
       "category": "Training aids"
     },
     {
-      "title": "Impact tape and face spray",
+      "title": "TaylorMade Stratus Tech Golf Glove 2-Pack",
       "store": "Amazon",
-      "url": "https://www.amazon.com/s?k=golf+impact+tape&tag=scratchpadgolf-app-20",
-      "category": "Training aids"
-    },
-    {
-      "title": "Yardage book and scorecard holders",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/s?k=golf+yardage+book+cover+scorecard+holder&tag=scratchpadgolf-app-20",
-      "category": "Accessories"
-    },
-    {
-      "title": "Golf pencils",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/s?k=golf+pencils&tag=scratchpadgolf-app-20",
-      "category": "Accessories"
-    },
-    {
-      "title": "Rain gloves",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/s?k=golf+rain+gloves&tag=scratchpadgolf-app-20",
+      "url": "https://www.amazon.com/dp/B0FXJJBNT5?tag=scratchpadgolf-app-20",
       "category": "Apparel"
     },
     {
-      "title": "Golf rain jackets",
+      "title": "Bushnell A1-Slope Compact Laser Rangefinder",
       "store": "Amazon",
-      "url": "https://www.amazon.com/s?k=golf+rain+jacket&tag=scratchpadgolf-app-20",
-      "category": "Apparel"
+      "url": "https://www.amazon.com/dp/B0HD9JBJ2P?tag=scratchpadgolf-app-20",
+      "category": "Accessories"
+    },
+    {
+      "title": "Titleist Pro V1 Golf Balls",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DPN7QZ9R?tag=scratchpadgolf-app-20",
+      "category": "Accessories"
     }
   ]
 }
