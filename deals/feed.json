@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-09T12:17:42.072624+00:00",
+ "generated": "2026-12-09T12:17:49.914549+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "ebay-133880442722-2026-12-09",
+   "store": "ebay",
+   "asin": null,
+   "ebay_item_id": "133880442722",
+   "board": "tech",
+   "category": "TECH",
+   "title": "80% Off Netgear Orbi RBK853 AX6000 Mesh WiFi 3-Pack (Certified Refurbished) - $237",
+   "summary": "Netgear Orbi RBK853 AX6000 tri-band mesh WiFi system, router plus 2 satellites, Certified Refurbished with a 2-year warranty and free shipping. $236.99 vs $1,199.99 previous price on eBay. Sold by Top Rated Plus seller Verdi Commerce.",
+   "price": 236.99,
+   "list_price": 1199.99,
+   "pct_off": 80.0,
+   "coupon": false,
+   "condition": "Certified Refurbished",
+   "image": "https://i.ebayimg.com/images/g/LugAAeSwvH1q~JHi/s-l1600.jpg",
+   "url": "https://www.ebay.com/itm/133880442722?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=app&toolid=10001&mkevt=1",
+   "page": "https://killerappz.dev/deals/ebay-133880442722.html?src=app",
+   "price_checked": "2026-12-09T07:16:00-05:00",
+   "posted": "2026-12-09T12:17:49.884720+00:00",
+   "app_category": null
+  },
   {
    "id": "B0DRW8231P-2026-12-09",
    "store": "amazon",
