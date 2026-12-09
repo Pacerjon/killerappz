@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-08T12:16:53.140983+00:00",
+ "generated": "2026-12-09T12:17:42.072624+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0DRW8231P-2026-12-09",
+   "store": "amazon",
+   "asin": "B0DRW8231P",
+   "ebay_item_id": null,
+   "board": "gifts",
+   "category": "TOYS",
+   "title": "20% Off LEGO Minecraft The Creeper 21276 Building Set - $31.95",
+   "summary": "LEGO Minecraft The Creeper 21276: a 665-piece poseable Creeper with a detachable head that hides a first-version Creeper minifigure and TNT element. Ages 10+, a solid holiday gift. $31.95 vs $39.99 list, 20% off.",
+   "price": 31.95,
+   "list_price": 39.99,
+   "pct_off": 20.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/51p408kKBpL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0DRW8231P?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0DRW8231P.html?src=app",
+   "price_checked": "2026-12-09T07:15:00-05:00",
+   "posted": "2026-12-09T12:17:42.028406+00:00",
+   "app_category": null
+  },
   {
    "id": "B09M64CDDH-2026-12-08",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B0DQWC47JN.html?src=app",
    "price_checked": "2026-11-25T08:20:16-05:00",
    "posted": "2026-11-25T13:20:44.038593+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0DGKR5MMP-2026-11-24",
-   "store": "amazon",
-   "asin": "B0DGKR5MMP",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "PETS",
-   "title": "35% Off Globlazer 70in Heavy Duty Cat Tree Tower - $89.99",
-   "summary": "Globlazer F70 Pro 70-inch cat tree with a roomy hammock, condo, sisal scratching posts and a removable top perch. $89.99 vs $138.99 list, 35% off.",
-   "price": 89.99,
-   "list_price": 138.99,
-   "pct_off": 35.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41q5XA1Ax4L._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0DGKR5MMP?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0DGKR5MMP.html?src=app",
-   "price_checked": "2026-11-24T07:16:00-05:00",
-   "posted": "2026-11-24T12:17:19.860174+00:00",
    "app_category": null
   }
  ]

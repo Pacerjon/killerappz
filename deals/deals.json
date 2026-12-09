@@ -1106,5 +1106,23 @@
   "price_checked": "2026-12-08T07:15:08-05:00",
   "date": "2026-12-08T12:16:53.082218+00:00",
   "pubDate": "Tue, 08 Dec 2026 12:16:53 +0000"
+ },
+ {
+  "board": "gifts",
+  "asin": "B0DRW8231P",
+  "title": "20% Off LEGO Minecraft The Creeper 21276 Building Set - $31.95",
+  "description": "LEGO Minecraft The Creeper 21276: a 665-piece poseable Creeper with a detachable head that hides a first-version Creeper minifigure and TNT element. Ages 10+, a solid holiday gift. $31.95 vs $39.99 list, 20% off. #AmazonDeals #CommissionsEarned",
+  "link": "https://www.amazon.com/dp/B0DRW8231P?tag=listworthy-20",
+  "image": "https://m.media-amazon.com/images/I/51p408kKBpL._SL500_.jpg",
+  "social": "\u26a1[TOYS] 20% off - LEGO Minecraft The Creeper 21276\n$31.95 (List $39.99)\nhttps://www.amazon.com/dp/B0DRW8231P?tag=listworthy-social-20\n#AmazonDeals #CommissionsEarned",
+  "social_link": "https://www.amazon.com/dp/B0DRW8231P?tag=listworthy-social-20",
+  "price": 31.95,
+  "list_price": 39.99,
+  "pct_off": 20.0,
+  "category": "TOYS",
+  "coupon": false,
+  "price_checked": "2026-12-09T07:15:00-05:00",
+  "date": "2026-12-09T12:17:42.028406+00:00",
+  "pubDate": "Wed, 09 Dec 2026 12:17:42 +0000"
  }
 ]
