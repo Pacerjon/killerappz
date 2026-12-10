@@ -244,6 +244,8 @@
       new Response(stream).text().then(function (txt) {
         var v = JSON.parse(txt);
         if (!v || !v.q) return;
+        // 6.1 bubbles carry the live vote's code: go vote on the web.
+        if (typeof v.sc === 'string' && CODE_RE.test(v.sc)) { location.replace('/v/' + v.sc); return; }
         document.getElementById('title').textContent = v.q;
         var n = (v.opts || []).length;
         document.getElementById('sub').textContent = n + ' picks from “' + (v.list || 'a list') + '”. Get the free app to vote.';
