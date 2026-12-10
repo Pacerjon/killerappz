@@ -2,47 +2,239 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Vote in Listworthy</title>
-<meta name="description" content="Someone started a vote in Listworthy. Get the free app to cast yours.">
-<meta property="og:title" content="Vote in Listworthy">
-<meta property="og:description" content="Someone started a vote in Listworthy. Get the free app to cast yours.">
+<title>Vote on Listworthy</title>
+<meta name="description" content="Someone started a vote on Listworthy. Tap a pick, no app needed.">
+<meta property="og:title" content="Vote on Listworthy">
+<meta property="og:description" content="Tap a pick, no app needed. Results update live.">
 <meta property="og:image" content="https://killerappz.dev/assets/appicon@2x.png">
-<link rel="apple-touch-icon" href="../assets/appicon.png">
+<link rel="apple-touch-icon" href="/assets/appicon.png">
 <style>
-  :root { --paper:#140D0D; --card:#241819; --cream:#F3EBC8; --ink:#F6EFE6; --muted:#B9AAA2; }
-  * { box-sizing:border-box; }
+  :root { --paper:#140D0D; --card:#241819; --line:#3A2E2E; --cream:#F3EBC8; --ink:#F6EFE6; --muted:#B9AAA2; --ox:#7A1315; --gold:#E9C46A; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink);
          font:16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         display:flex; align-items:center; justify-content:center; padding:24px 16px; }
-  main { width:100%; max-width:420px; text-align:center; }
-  img.logo { width:84px; height:84px; border-radius:20px; }
-  h1 { font-size:26px; line-height:1.15; margin:18px 0 6px; }
-  p { color:var(--muted); margin:0 0 22px; }
-  ol { text-align:left; color:var(--muted); background:var(--card); border-radius:18px; padding:14px 18px 14px 36px;
-       margin:18px 0 0; font-size:14px; }
+         display:flex; justify-content:center; padding:24px 16px calc(24px + env(safe-area-inset-bottom)); }
+  main { width:100%; max-width:440px; }
+  .center { text-align:center; }
+  img.logo { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size:26px; line-height:1.15; margin:14px 0 4px; }
+  p { color:var(--muted); margin:0 0 18px; }
+  .meta { color:var(--muted); font-size:14px; margin:0 0 18px; }
+  .status { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+            padding:4px 10px; border-radius:20px; background:var(--card); color:var(--muted); }
+  .status.live::before { content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:#5FD38D; margin-right:6px; vertical-align:1px; }
+  .opt { position:relative; display:flex; gap:12px; align-items:center; width:100%; text-align:left; color:var(--ink);
+         background:var(--card); border:2px solid var(--line); border-radius:18px; padding:10px; margin:0 0 10px;
+         font:inherit; cursor:pointer; overflow:hidden; }
+  .opt:disabled { cursor:default; }
+  .opt.mine { border-color:var(--cream); }
+  .opt.win { border-color:var(--gold); }
+  .bar { position:absolute; inset:0 auto 0 0; background:rgba(243,235,200,.08); transition:width .4s ease; }
+  .poster { position:relative; width:52px; height:78px; border-radius:8px; object-fit:cover; background:#3A2E2E; flex:none; }
+  .ph { position:relative; width:52px; height:78px; border-radius:8px; background:#3A2E2E; flex:none; display:flex;
+        align-items:center; justify-content:center; font-weight:800; color:var(--cream); font-size:22px; }
+  .body { position:relative; flex:1; min-width:0; }
+  .t { font-weight:700; font-size:17px; line-height:1.2; }
+  .s { color:var(--muted); font-size:13px; }
+  .dots { display:flex; flex-wrap:wrap; gap:4px; margin-top:6px; }
+  .dot { min-width:24px; height:24px; padding:0 5px; border-radius:12px; background:var(--ox); color:var(--cream);
+         font-size:11px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+  .count { position:relative; font-weight:800; font-size:20px; color:var(--cream); min-width:28px; text-align:right; }
+  .crown { position:relative; font-size:22px; }
+  .tip { color:var(--muted); font-size:13px; text-align:center; margin:4px 0 22px; }
+  .btn { display:block; width:100%; padding:15px; border-radius:28px; font-weight:700; font-size:17px; text-align:center;
+         text-decoration:none; border:0; font-family:inherit; cursor:pointer; }
+  .primary { background:var(--cream); color:#5C1414; }
+  .ghost { background:var(--card); color:var(--ink); border:1px solid var(--line); }
+  .made { margin-top:28px; padding:18px; border-radius:18px; background:var(--card); text-align:center; }
+  .made p { margin:6px 0 14px; }
+  .sheet { position:fixed; inset:0; background:rgba(0,0,0,.6); display:none; align-items:flex-end; justify-content:center; padding:16px; }
+  .sheet.on { display:flex; }
+  .panel { width:100%; max-width:440px; background:var(--card); border-radius:22px; padding:22px; text-align:center; }
+  .panel input { width:130px; font:800 30px/1 -apple-system, sans-serif; text-align:center; letter-spacing:.12em; text-transform:uppercase;
+                 padding:12px; border-radius:14px; border:2px solid var(--line); background:var(--paper); color:var(--cream); margin:4px 0 16px; }
+  .panel .btn { margin-top:8px; }
+  .err { color:#F2A3A3; text-align:center; font-size:14px; min-height:20px; margin:6px 0; }
+  ol { text-align:left; color:var(--muted); background:var(--card); border-radius:18px; padding:14px 18px 14px 36px; margin:18px 0 0; font-size:14px; }
   ol b { color:var(--ink); }
-  .btn { display:block; width:100%; padding:16px; border-radius:28px; font-weight:700;
-         font-size:17px; text-decoration:none; background:var(--cream); color:#5C1414; }
+  [hidden] { display:none !important; }
 </style>
 </head>
 <body>
 <main>
-  <img class="logo" src="../assets/appicon@2x.png" alt="Listworthy app icon">
-  <h1 id="title">There's a vote going</h1>
-  <p id="sub">Someone in your chat started a vote in Listworthy.</p>
-  <a class="btn" href="https://apps.apple.com/us/app/listworthy/id6752911163?pt=128166069&amp;ct=imessage-vote&amp;mt=8">Get Listworthy free</a>
-  <ol>
-    <li>Get Listworthy on your iPhone or iPad.</li>
-    <li>Go back to the chat in <b>Messages</b>.</li>
-    <li>Tap the vote and pick one. Your vote shows up for everyone.</li>
-  </ol>
+  <!-- 6.1 live vote: killerappz.dev/v/CODE or /app/v.html#CODE -->
+  <section id="live" hidden>
+    <div class="center">
+      <img class="logo" src="/assets/appicon@2x.png" alt="Listworthy app icon">
+      <h1 id="q">Loading the vote…</h1>
+      <div class="meta"><span id="status" class="status">Loading</span> <span id="by"></span></div>
+    </div>
+    <div id="opts"></div>
+    <div class="err" id="err"></div>
+    <div class="tip" id="tip">Tap a pick. Tap another to change it.</div>
+    <div class="made">
+      <strong>Made with Listworthy</strong>
+      <p>Watchlists, wishlists, top 10s. Start your own vote from any list.</p>
+      <a class="btn primary" id="get" href="https://apps.apple.com/us/app/listworthy/id6752911163?pt=128166069&amp;ct=web-vote&amp;mt=8">Get Listworthy free</a>
+    </div>
+  </section>
+
+  <!-- 5.8 to 6.0 Messages bubbles: the vote lives in Messages -->
+  <section id="legacy" class="center">
+    <img class="logo" src="/assets/appicon@2x.png" alt="Listworthy app icon">
+    <h1 id="title">There's a vote going</h1>
+    <p id="sub">Someone in your chat started a vote in Listworthy.</p>
+    <a class="btn primary" href="https://apps.apple.com/us/app/listworthy/id6752911163?pt=128166069&amp;ct=imessage-vote&amp;mt=8">Get Listworthy free</a>
+    <ol>
+      <li>Get Listworthy on your iPhone or iPad.</li>
+      <li>Go back to the chat in <b>Messages</b>.</li>
+      <li>Tap the vote and pick one. Your vote shows up for everyone.</li>
+    </ol>
+  </section>
 </main>
+
+<div class="sheet" id="sheet">
+  <div class="panel">
+    <strong style="font-size:19px">Your initials?</strong>
+    <p style="margin:6px 0 10px">So everyone can see who picked what. Up to 3 letters.</p>
+    <input id="ini" maxlength="3" autocomplete="off" autocapitalize="characters" inputmode="text" placeholder="ABC">
+    <button class="btn primary" id="iniGo">Vote</button>
+    <button class="btn ghost" id="iniSkip">Skip</button>
+  </div>
+</div>
+
 <script>
-  // Show the question when the browser can unpack it (Safari 16.4+).
-  (function () {
-    var payload = location.hash.slice(1);
+(function () {
+  var CODE_RE = /^[A-HJ-NP-Z2-9]{6}$/;
+  var pathCode = (location.pathname.match(/^\/v\/([A-Za-z0-9]{6})\/?$/) || [])[1];
+  var hash = location.hash.slice(1);
+  var code = (pathCode || (CODE_RE.test(hash.toUpperCase()) ? hash : '') || '').toUpperCase();
+
+  if (!code) { legacy(); return; }
+
+  // Same origin once killerappz.dev/api is routed to the Worker; workers.dev until then.
+  var qs = new URLSearchParams(location.search);
+  var API = pathCode ? '/api' : 'https://listworthy-api.p64v82hm72.workers.dev/api';
+  if (/^localhost$|^127\.0\.0\.1$/.test(location.hostname) && qs.get('api')) API = qs.get('api');
+
+  document.getElementById('legacy').hidden = true;
+  document.getElementById('live').hidden = false;
+
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  var voter = store('lw.voter');
+  if (!voter || !/^[A-Za-z0-9-]{16,64}$/.test(voter)) {
+    voter = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+      : Array.from({ length: 32 }, function () { return 'abcdef0123456789'[Math.floor(Math.random() * 16)]; }).join('');
+    store('lw.voter', voter);
+  }
+  var state = null, pending = null, busy = false;
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML.replace(/"/g, '&quot;'); }
+
+  function render(s) {
+    state = s;
+    $('q').textContent = s.question;
+    document.title = s.question + ' · Listworthy vote';
+    var st = $('status');
+    st.className = 'status' + (s.closed ? '' : ' live');
+    st.textContent = s.closed ? 'Voting closed' : 'Live';
+    $('by').textContent = (s.starter ? 'Started by ' + s.starter + ' · ' : '') + s.total + (s.total === 1 ? ' vote' : ' votes');
+    $('tip').textContent = s.closed
+      ? (s.winner ? 'The votes are in.' : (s.tie ? 'It ended in a tie.' : 'Nobody voted.'))
+      : (s.mine ? 'Got it. Tap another to change your pick.' : 'Tap a pick. Tap another to change it.');
+    var max = Math.max.apply(null, [1].concat(s.options.map(function (o) { return s.counts[o.id] || 0; })));
+    $('opts').innerHTML = s.options.map(function (o) {
+      var n = s.counts[o.id] || 0;
+      var who = s.voters.filter(function (v) { return v.option === o.id; });
+      var win = s.winner === o.id;
+      var art = o.poster
+        ? '<img class="poster" src="' + esc(o.poster) + '" alt="" loading="lazy">'
+        : '<div class="ph">' + esc(o.title.replace(/^(the|a|an)\s+/i, '').charAt(0).toUpperCase()) + '</div>';
+      return '<button class="opt' + (s.mine === o.id ? ' mine' : '') + (win ? ' win' : '') + '" data-id="' + esc(o.id) + '"' + (s.closed ? ' disabled' : '') + '>' +
+        '<span class="bar" style="width:' + (s.total ? Math.round((n / max) * 100) : 0) + '%"></span>' + art +
+        '<span class="body"><div class="t">' + esc(o.title) + '</div>' + (o.subtitle ? '<div class="s">' + esc(o.subtitle) + '</div>' : '') +
+        '<div class="dots">' + who.map(function (v) { return '<span class="dot">' + esc(v.initials || '•') + '</span>'; }).join('') + '</div></span>' +
+        (win ? '<span class="crown" aria-label="Winner">👑</span>' : '') +
+        '<span class="count">' + n + '</span></button>';
+    }).join('');
+  }
+
+  $('opts').addEventListener('click', function (e) {
+    var b = e.target.closest('.opt');
+    if (!b || !state || state.closed || busy) return;
+    var id = b.getAttribute('data-id');
+    if (id === state.mine) return;
+    if (store('lw.initials') === null && !state.mine) { pending = id; openSheet(); return; }
+    cast(id, store('lw.initials') || '');
+  });
+
+  function openSheet() { $('sheet').classList.add('on'); setTimeout(function () { $('ini').focus(); }, 50); }
+  function closeSheet(initials) {
+    $('sheet').classList.remove('on');
+    store('lw.initials', initials);
+    if (pending) { cast(pending, initials); pending = null; }
+  }
+  $('ini').addEventListener('input', function () { this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3); });
+  $('iniGo').addEventListener('click', function () { closeSheet($('ini').value); });
+  $('iniSkip').addEventListener('click', function () { closeSheet(''); });
+  $('ini').addEventListener('keydown', function (e) { if (e.key === 'Enter') closeSheet($('ini').value); });
+
+  function cast(option, initials) {
+    busy = true; $('err').textContent = '';
+    fetch(API + '/votes/' + code + '/cast', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-LW-Voter': voter },
+      body: JSON.stringify({ option: option, initials: initials })
+    }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok, status: r.status, d: d }; }); })
+      .then(function (r) {
+        if (r.ok) render(r.d);
+        else if (r.d && r.d.state) render(r.d.state);
+        if (!r.ok) $('err').textContent = r.status === 409 ? 'Voting is closed.' : (r.status === 429 ? 'Too many taps. Try again in a minute.' : 'That didn’t go through. Try again.');
+      })
+      .catch(function () { $('err').textContent = 'No connection. Try again.'; })
+      .then(function () { busy = false; });
+  }
+
+  function load() {
+    return fetch(API + '/votes/' + code + '?voter=' + encodeURIComponent(voter))
+      .then(function (r) {
+        if (r.status === 404) { notFound(); throw 0; }
+        return r.json();
+      }).then(render);
+  }
+
+  function notFound() {
+    $('q').textContent = 'This vote is gone';
+    $('status').textContent = 'Not found';
+    $('status').className = 'status';
+    $('by').textContent = '';
+    $('tip').textContent = 'Votes are removed 30 days after they close. Start your own in Listworthy.';
+    $('opts').innerHTML = '';
+  }
+
+  // Live results: WebSocket, with a slow poll as a backup.
+  var ws, retry = 1000;
+  function connect() {
+    if (!('WebSocket' in window) || (state && state.closed)) return;
+    var base = API.charAt(0) === '/' ? location.origin.replace(/^http/, 'ws') + API : API.replace(/^http/, 'ws');
+    try { ws = new WebSocket(base + '/votes/' + code + '/live?voter=' + encodeURIComponent(voter)); } catch (e) { return; }
+    ws.onmessage = function (e) { try { render(JSON.parse(e.data)); retry = 1000; } catch (_) {} };
+    ws.onclose = function () { if (state && state.closed) return; setTimeout(connect, retry); retry = Math.min(retry * 2, 30000); };
+  }
+  setInterval(function () {
+    if (document.hidden || (ws && ws.readyState === 1) || (state && state.closed)) return;
+    load().catch(function () {});
+  }, 15000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) load().catch(function () {}); });
+
+  load().then(connect).catch(function (e) { if (e !== 0) $('err').textContent = 'Couldn’t load the vote. Check your connection.'; });
+
+  // ---- 5.8 to 6.0 bubbles ----
+  function legacy() {
+    var payload = hash;
     if (!payload || !('DecompressionStream' in window)) return;
     try {
       var b64 = payload.replace(/-/g, '+').replace(/_/g, '/');
@@ -58,7 +250,8 @@
         document.title = v.q + ' · Listworthy';
       }).catch(function () {});
     } catch (e) {}
-  })();
+  }
+})();
 </script>
 </body>
 </html>
