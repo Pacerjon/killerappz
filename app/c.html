@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Can you beat it? · Listworthy</title>
-<meta name="description" content="A friend set a Higher or Lower score in Listworthy. Get the free app and try to beat it.">
+<meta name="description" content="A friend sent you a Listworthy challenge. Get the free app and see how you compare.">
 <meta property="og:title" content="Can you beat it?">
-<meta property="og:description" content="A friend set a Higher or Lower score in Listworthy. Get the free app and try to beat it.">
+<meta property="og:description" content="A friend sent you a Listworthy challenge. Get the free app and see how you compare.">
 <meta property="og:image" content="https://killerappz.dev/assets/appicon@2x.png">
 <link rel="apple-touch-icon" href="../assets/appicon.png">
 <style>
@@ -32,7 +32,7 @@
   <img class="logo" src="../assets/appicon@2x.png" alt="Listworthy app icon">
   <div class="score" id="score">?</div>
   <h1 id="title">in a row. Can you beat it?</h1>
-  <p id="sub">A friend set a Higher or Lower score in Listworthy.</p>
+  <p id="sub">A friend sent you a Listworthy challenge.</p>
   <a id="play" class="btn primary" href="#" style="display:none">Play in Listworthy</a>
   <a class="btn ghost" href="https://apps.apple.com/us/app/listworthy/id6752911163?pt=128166069&amp;ct=imessage-challenge&amp;mt=8">Get Listworthy free</a>
 </main>
@@ -48,12 +48,30 @@
       new Response(stream).text().then(function (txt) {
         var c = JSON.parse(txt);
         if (!c || typeof c.s !== 'number' || !c.t) return;
-        document.getElementById('score').textContent = c.s;
-        document.getElementById('sub').textContent = 'Higher or Lower: ' + (c.n || 'Listworthy') + '. Guess whether each one scores higher or lower.';
+        // 6.0: every game can send a challenge, not just Higher or Lower.
+        var topic = c.n || 'Listworthy';
+        var team = (typeof c.f === 'number') ? c.f.toFixed(1) : '?';
+        var games = {
+          hilo:   { big: c.s, title: 'in a row. Can you beat it?', page: 'Beat ' + c.s + ' in a row',
+                    sub: 'Higher or Lower: ' + topic + '. Guess whether each one scores higher or lower.' },
+          budget: { big: team, title: 'team score. Can you beat it?', page: 'Beat a ' + team + ' team',
+                    sub: 'Budget Draft: ' + topic + '. Same 20 titles, $150 for 5. Draft a better team.' },
+          blind:  { big: '10', title: 'titles, ranked blind. Match me?', page: 'Rank the same 10 blind',
+                    sub: 'Blind Ranking: ' + topic + '. Place each title 1 to 10 for good, then compare lists.' },
+          island: { big: '5', title: 'picks. Pack like me?', page: 'Pack the same island',
+                    sub: 'Desert Island: ' + topic + '. Keep only 5, then see how many you both packed.' },
+          tiers:  { big: '60s', title: 'same 10 titles. Do we agree?', page: 'Tier the same 10',
+                    sub: 'Tier Sprint: ' + topic + '. S to F against the clock, then see where you agree.' }
+        };
+        var g = games[c.g] || games.hilo;
+        document.getElementById('score').textContent = g.big;
+        document.getElementById('title').textContent = g.title;
+        document.getElementById('sub').textContent = g.sub;
         var play = document.getElementById('play');
-        play.href = 'listworthy://challenge?g=hilo&t=' + encodeURIComponent(c.t) + '&s=' + c.s;
+        play.href = 'listworthy://challenge?g=' + encodeURIComponent(c.g || 'hilo') + '&t=' + encodeURIComponent(c.t) +
+                    '&s=' + c.s + (c.d ? '&c=' + payload : '');
         play.style.display = 'block';
-        document.title = 'Beat ' + c.s + ' in a row · Listworthy';
+        document.title = g.page + ' · Listworthy';
       }).catch(function () {});
     } catch (e) {}
   })();
