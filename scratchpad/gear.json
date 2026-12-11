@@ -1,11 +1,15 @@
 {
   "updated": "2026-12-09",
+  "pricesAsOf": "2026-12-10T20:04:46-05:00",
   "deal": {
     "title": "Srixon Q-Star Tour Divide Golf Balls, Two-Tone Urethane",
     "store": "Amazon",
     "url": "https://www.amazon.com/dp/B0CS27ZVS9?tag=scratchpadgolf-app-20",
     "imageURL": "https://m.media-amazon.com/images/I/51PeDyG1auL._SL500_.jpg",
-    "category": "Accessories"
+    "category": "Accessories",
+    "price": "$27.99",
+    "asin": "B0CS27ZVS9",
+    "group": "Balls"
   },
   "article": {
     "title": "Lag putts: pace beats line",
@@ -15,64 +19,238 @@
   },
   "picks": [
     {
-      "title": "Used drivers",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+driver&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-      "category": "Clubs"
-    },
-    {
-      "title": "Used fairway woods",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+fairway+wood&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-      "category": "Clubs"
-    },
-    {
-      "title": "Used iron sets",
-      "store": "eBay",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+iron+set&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-      "category": "Clubs"
-    },
-    {
-      "title": "Cleveland RTZ 56 Degree Sand Wedge",
+      "title": "Titleist Pro V1 Golf Balls, 1 Dozen",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0DR39YPQR?tag=scratchpadgolf-app-20",
-      "category": "Clubs"
+      "url": "https://www.amazon.com/dp/B0DPN7QZ9R?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31bPsWm1ecL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Balls",
+      "price": "$52.99",
+      "asin": "B0DPN7QZ9R"
     },
     {
-      "title": "Cobra Tour Trusty Wedge Set, 52/56/60",
+      "title": "Callaway Supersoft Golf Balls, 1 Dozen",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0G2PV653H?tag=scratchpadgolf-app-20",
-      "category": "Clubs"
+      "url": "https://www.amazon.com/dp/B0FX34N1GG?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41h7zNeqQbL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Balls",
+      "price": "$25.00",
+      "asin": "B0FX34N1GG"
     },
     {
-      "title": "PuttOUT Medium Putting Mat, 7.9 ft",
+      "title": "Callaway 300 Pro Slope Laser Rangefinder",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0777137V2?tag=scratchpadgolf-app-20",
-      "category": "Training aids"
-    },
-    {
-      "title": "PUTT-A-BOUT Par Three Putting Green, 9 x 3 ft",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B001B6CH0S?tag=scratchpadgolf-app-20",
-      "category": "Training aids"
-    },
-    {
-      "title": "TaylorMade Stratus Tech Golf Glove 2-Pack",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0FXJJBNT5?tag=scratchpadgolf-app-20",
-      "category": "Apparel"
+      "url": "https://www.amazon.com/dp/B01KP195PY?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41KUI4Uu1tL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Rangefinders",
+      "price": "$169.99",
+      "asin": "B01KP195PY"
     },
     {
       "title": "Bushnell A1-Slope Compact Laser Rangefinder",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0HD9JBJ2P?tag=scratchpadgolf-app-20",
-      "category": "Accessories"
+      "imageURL": "https://m.media-amazon.com/images/I/41Cw3WyZo9L._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Rangefinders",
+      "price": "$237.45",
+      "asin": "B0HD9JBJ2P"
     },
     {
-      "title": "Titleist Pro V1 Golf Balls",
+      "title": "Voice Caddie SC200Plus Portable Launch Monitor",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0DPN7QZ9R?tag=scratchpadgolf-app-20",
-      "category": "Accessories"
+      "url": "https://www.amazon.com/dp/B07R8JV36B?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41kLicP-lGL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Launch monitors",
+      "price": "$161.99",
+      "asin": "B07R8JV36B"
+    },
+    {
+      "title": "PRGR HS 130-A Portable Launch Monitor",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B097DWG9MN?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/3113hFJ1T5L._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Launch monitors",
+      "price": "$179.99",
+      "asin": "B097DWG9MN"
+    },
+    {
+      "title": "PUTT-A-BOUT Par Three Putting Green, 9 x 3 ft",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B001B6CH0S?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41CW-HplPwL._SL500_.jpg",
+      "category": "Training aids",
+      "group": "Training aids",
+      "price": "$37.45",
+      "asin": "B001B6CH0S"
+    },
+    {
+      "title": "13 Under Golf TA25 Weighted Swing Trainer",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DVBFMZKH?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31EYMHuo6bL._SL500_.jpg",
+      "category": "Training aids",
+      "group": "Training aids",
+      "price": "$127.99",
+      "asin": "B0DVBFMZKH"
+    },
+    {
+      "title": "Cleveland RTX 6 Zipcore Wedge, 56 Degree",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0BS53WX8J?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31m2naQ03QL._SL500_.jpg",
+      "category": "Clubs",
+      "group": "Clubs",
+      "price": "$121.98",
+      "asin": "B0BS53WX8J"
+    },
+    {
+      "title": "Cobra Tour Trusty Wedge Set, 52/56/60",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0G2PV653H?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41hWxoEgWDL._SL500_.jpg",
+      "category": "Clubs",
+      "group": "Clubs",
+      "price": "$237.15",
+      "asin": "B0G2PV653H"
+    },
+    {
+      "title": "Used drivers",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+driver&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs",
+      "group": "Clubs"
+    },
+    {
+      "title": "Used fairway woods",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+fairway+wood&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs",
+      "group": "Clubs"
+    },
+    {
+      "title": "Used iron sets",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=golf+iron+set&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs",
+      "group": "Clubs"
+    },
+    {
+      "title": "TaylorMade Classic Stand Bag",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0BTR4N43Q?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41SRiWyuEQL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Bags",
+      "price": "$159.99",
+      "asin": "B0BTR4N43Q"
+    },
+    {
+      "title": "Callaway Solana TRX V3 Golf Shoes",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0CK3FNDDB?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31irR74LabL._SL500_.jpg",
+      "category": "Apparel",
+      "group": "Shoes",
+      "price": "$94.77",
+      "asin": "B0CK3FNDDB"
+    },
+    {
+      "title": "New Balance 997 Waterproof Golf Shoes",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FLF7T2PM?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41zAOOzRxfL._SL500_.jpg",
+      "category": "Apparel",
+      "group": "Shoes",
+      "price": "$114.74",
+      "asin": "B0FLF7T2PM"
+    },
+    {
+      "title": "Nike Dri-FIT ADV Club Structured Cap",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0CTKXBZTP?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31VYQV70CbL._SL500_.jpg",
+      "category": "Apparel",
+      "group": "Hats",
+      "price": "$24.00",
+      "asin": "B0CTKXBZTP"
+    },
+    {
+      "title": "adidas Superlite Golf Hat",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0CHBJJMNW?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/21sTBLHvg9L._SL500_.jpg",
+      "category": "Apparel",
+      "group": "Hats",
+      "price": "$21.00",
+      "asin": "B0CHBJJMNW"
+    },
+    {
+      "title": "Jiskan Waffle Microfiber Golf Towels, 3 Pack",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0F4XF8JKR?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/51UYFdSl7jL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Towels",
+      "price": "$8.99",
+      "asin": "B0F4XF8JKR"
+    },
+    {
+      "title": "SHANKITGOLF Funny Golf Towel with Clip",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B07KB75KY8?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/410tMGUtBzL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Towels",
+      "price": "$8.96",
+      "asin": "B07KB75KY8"
+    },
+    {
+      "title": "Callaway 4-in-1 Divot Repair Tool",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B06XGNHD7B?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/411kvuindfL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Tools",
+      "price": "$10.75",
+      "asin": "B06XGNHD7B"
+    },
+    {
+      "title": "Blue Tees 6-in-1 Divot Tool and Ball Marker",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0B1LFXC9W?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31UU+kYxNCL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Tools",
+      "price": "$17.99",
+      "asin": "B0B1LFXC9W"
     }
-  ]
+  ],
+  "holders": [
+    {
+      "title": "Handy Picks Leather Scorecard Holder",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B098LH5S7K?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/61WTXXs15fS._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Holders",
+      "price": "$12.99",
+      "asin": "B098LH5S7K"
+    },
+    {
+      "title": "CRAFTSMAN GOLF Scorecard and Yardage Book Holder",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0H26XT29V?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/517QnjBu1nL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Holders",
+      "price": "$18.99",
+      "asin": "B0H26XT29V"
+    }
+  ],
+  "holdersSearch": "https://www.amazon.com/s?k=golf+scorecard+holder&tag=scratchpadgolf-app-20"
 }
