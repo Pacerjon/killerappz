@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-10T12:16:56.353664+00:00",
+ "generated": "2026-12-11T12:15:37.883393+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B00939I7EK-2026-12-11",
+   "store": "amazon",
+   "asin": "B00939I7EK",
+   "ebay_item_id": null,
+   "board": "kitchen",
+   "category": "KITCHEN",
+   "title": "45% Off Ninja Kitchen System Pro BL770 Blender - $119.99",
+   "summary": "Ninja Kitchen System Pro BL770: 1500W blender and food processor with a 72 oz pitcher, 8-cup processing bowl and two 16 oz to-go cups. $119.99 vs $219.99 list, 45% off.",
+   "price": 119.99,
+   "list_price": 219.99,
+   "pct_off": 45.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41+T+Alqn6L._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B00939I7EK?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B00939I7EK.html?src=app",
+   "price_checked": "2026-12-11T07:14:58-05:00",
+   "posted": "2026-12-11T12:15:37.815503+00:00",
+   "app_category": null
+  },
   {
    "id": "B0CM6VDKSQ-2026-12-10",
    "store": "amazon",

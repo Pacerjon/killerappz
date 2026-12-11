@@ -1162,5 +1162,23 @@
   "price_checked": "2026-12-10T07:15:00-05:00",
   "date": "2026-12-10T12:16:56.320400+00:00",
   "pubDate": "Thu, 10 Dec 2026 12:16:56 +0000"
+ },
+ {
+  "board": "kitchen",
+  "asin": "B00939I7EK",
+  "title": "45% Off Ninja Kitchen System Pro BL770 Blender - $119.99",
+  "description": "Ninja Kitchen System Pro BL770: 1500W blender and food processor with a 72 oz pitcher, 8-cup processing bowl and two 16 oz to-go cups. $119.99 vs $219.99 list, 45% off. #AmazonDeals #CommissionsEarned",
+  "link": "https://www.amazon.com/dp/B00939I7EK?tag=listworthy-20",
+  "image": "https://m.media-amazon.com/images/I/41+T+Alqn6L._SL500_.jpg",
+  "social": "\u26a1[KITCHEN] 45% off - Ninja Kitchen System Pro BL770 Blender & Processor\n$119.99 (List $219.99)\nhttps://www.amazon.com/dp/B00939I7EK?tag=listworthy-social-20\n#AmazonDeals #CommissionsEarned",
+  "social_link": "https://www.amazon.com/dp/B00939I7EK?tag=listworthy-social-20",
+  "price": 119.99,
+  "list_price": 219.99,
+  "pct_off": 45.0,
+  "category": "KITCHEN",
+  "coupon": false,
+  "price_checked": "2026-12-11T07:14:58-05:00",
+  "date": "2026-12-11T12:15:37.815503+00:00",
+  "pubDate": "Fri, 11 Dec 2026 12:15:37 +0000"
  }
 ]
