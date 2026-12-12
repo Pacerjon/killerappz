@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-11T12:15:37.883393+00:00",
+ "generated": "2026-12-12T12:16:26.581677+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B01M0A3BKH-2026-12-12",
+   "store": "amazon",
+   "asin": "B01M0A3BKH",
+   "ebay_item_id": null,
+   "board": "travel",
+   "category": "LUGGAGE",
+   "title": "41% Off Samsonite Freeform Hardside Carry-On Luggage - $129.99",
+   "summary": "Samsonite Freeform hardside carry-on with spinner wheels, expandable shell and a layout that meets most airline cabin size limits. $129.99 vs $219.99 list, 41% off.",
+   "price": 129.99,
+   "list_price": 219.99,
+   "pct_off": 41.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/31YKUcisGOL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B01M0A3BKH?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B01M0A3BKH.html?src=app",
+   "price_checked": "2026-12-12T07:14:55-05:00",
+   "posted": "2026-12-12T12:16:26.529248+00:00",
+   "app_category": null
+  },
   {
    "id": "B00939I7EK-2026-12-11",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B000TTSXNI.html?src=app",
    "price_checked": "2026-11-28T08:55:00-05:00",
    "posted": "2026-11-28T13:56:26.267929+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0CBPNWCVS-2026-11-27",
-   "store": "amazon",
-   "asin": "B0CBPNWCVS",
-   "ebay_item_id": null,
-   "board": "tech",
-   "category": "TECH",
-   "title": "33% Off Logitech MK540 Wireless Keyboard & Mouse Combo - $39.99",
-   "summary": "Logitech MK540 full-size wireless keyboard and mouse combo with a quiet keyboard, number pad, palm rest and up to 36 months of keyboard battery life. $39.99 vs $59.99 list, a Black Friday deal.",
-   "price": 39.99,
-   "list_price": 59.99,
-   "pct_off": 33.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41AOC-GDWHL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0CBPNWCVS?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0CBPNWCVS.html?src=app",
-   "price_checked": "2026-11-27T07:15:00-05:00",
-   "posted": "2026-11-27T12:16:22.207483+00:00",
    "app_category": null
   }
  ]
