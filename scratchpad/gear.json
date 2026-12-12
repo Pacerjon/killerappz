@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11",
-  "pricesAsOf": "2026-12-11T05:42:23-05:00",
+  "updated": "2026-12-12",
+  "pricesAsOf": "2026-12-12T05:43:12-05:00",
   "deal": {
-    "title": "FootJoy QMotion Golf Shoes, Men's",
+    "title": "Bushnell iON Elite GPS Golf Watch, Black",
     "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0GFCTMHQT?tag=scratchpadgolf-app-20",
-    "imageURL": "https://m.media-amazon.com/images/I/41Ny1nyk+cL._SL500_.jpg",
-    "category": "Apparel",
-    "price": "$72.77",
-    "asin": "B0GFCTMHQT",
-    "group": "Shoes"
+    "url": "https://www.amazon.com/dp/B0BDMT1X9H?tag=scratchpadgolf-app-20",
+    "imageURL": "https://m.media-amazon.com/images/I/41UtjxEAJiL._SL500_.jpg",
+    "category": "Accessories",
+    "group": "Launch monitors",
+    "price": "$149.99",
+    "asin": "B0BDMT1X9H"
   },
   "article": {
     "title": "Lag putts: pace beats line",
@@ -156,7 +156,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31irR74LabL._SL500_.jpg",
       "category": "Apparel",
       "group": "Shoes",
-      "price": "$94.77",
+      "price": "$100.52",
       "asin": "B0CK3FNDDB"
     },
     {
@@ -186,14 +186,14 @@
       "imageURL": "https://m.media-amazon.com/images/I/21sTBLHvg9L._SL500_.jpg",
       "category": "Apparel",
       "group": "Hats",
-      "price": "$21.00",
+      "price": "$19.60",
       "asin": "B0CHBJJMNW"
     },
     {
       "title": "Jiskan Waffle Microfiber Golf Towels, 3 Pack",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0F4XF8JKR?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/51UYFdSl7jL._SL500_.jpg",
+      "imageURL": "https://m.media-amazon.com/images/I/41CeSbSiLzL._SL500_.jpg",
       "category": "Accessories",
       "group": "Towels",
       "price": "$8.99",
@@ -238,7 +238,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/61WTXXs15fS._SL500_.jpg",
       "category": "Accessories",
       "group": "Holders",
-      "price": "$12.99",
+      "price": "$14.99",
       "asin": "B098LH5S7K"
     },
     {
