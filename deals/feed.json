@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-12T12:16:26.581677+00:00",
+ "generated": "2026-12-13T12:15:26.995363+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B088KRPCQJ-2026-12-13",
+   "store": "amazon",
+   "asin": "B088KRPCQJ",
+   "ebay_item_id": null,
+   "board": "tech",
+   "category": "AUDIO",
+   "title": "36% Off Bose TV Speaker Bluetooth Soundbar - $179",
+   "summary": "Bose TV Speaker, a compact all-in-one soundbar with Bluetooth and HDMI-ARC, built to make TV dialogue clearer. Remote and optical cable included. $179 vs $279 list, 36% off.",
+   "price": 179.0,
+   "list_price": 279.0,
+   "pct_off": 36.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/21fIMvG+eQL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B088KRPCQJ?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B088KRPCQJ.html?src=app",
+   "price_checked": "2026-12-13T07:14:50-05:00",
+   "posted": "2026-12-13T12:15:26.939699+00:00",
+   "app_category": null
+  },
   {
    "id": "B01M0A3BKH-2026-12-12",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B0076R6MVQ.html?src=app",
    "price_checked": "2026-11-29T08:52:00-05:00",
    "posted": "2026-11-29T13:54:10.121178+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B000TTSXNI-2026-11-28",
-   "store": "amazon",
-   "asin": "B000TTSXNI",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "HOME",
-   "title": "26% Off Lasko 23\" Oscillating Ceramic Space Heater - $59.49",
-   "summary": "Lasko 1500W ceramic tower space heater with thermostat, remote and 7-hour timer. $59.49 vs $79.99 list, 26% off.",
-   "price": 59.49,
-   "list_price": 79.99,
-   "pct_off": 26.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/31K0zeAbFFL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B000TTSXNI?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B000TTSXNI.html?src=app",
-   "price_checked": "2026-11-28T08:55:00-05:00",
-   "posted": "2026-11-28T13:56:26.267929+00:00",
    "app_category": null
   }
  ]
