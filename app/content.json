@@ -3499,15 +3499,16 @@
      "GamesRadar+",
      "Digital Trends",
      "Creative Bloq",
-     "Collider"
+     "Collider",
+     "GameSpot"
     ],
-    "listCount": 8
+    "listCount": 9
    },
    "items": [
     {
      "title": "Grand Theft Auto VI",
      "year": "2026",
-     "lists": 8
+     "lists": 9
     },
     {
      "title": "Resident Evil Requiem",
@@ -3527,15 +3528,20 @@
     {
      "title": "Pragmata",
      "year": "2026",
-     "lists": 5
+     "lists": 6
     },
     {
      "title": "The Legend of Zelda: Ocarina of Time",
      "year": "2026",
-     "lists": 4
+     "lists": 5
     },
     {
      "title": "The Blood of Dawnwalker",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "Big Walk",
      "year": "2026",
      "lists": 4
     },
@@ -3548,11 +3554,6 @@
      "title": "Mina the Hollower",
      "year": "2026",
      "lists": 4
-    },
-    {
-     "title": "Big Walk",
-     "year": "2026",
-     "lists": 3
     },
     {
      "title": "Crimson Desert",
@@ -3595,14 +3596,14 @@
      "lists": 2
     },
     {
-     "title": "Castlevania: Belmont's Curse",
+     "title": "Onimusha: Way of the Sword",
      "year": "2026",
-     "lists": 1
+     "lists": 2
     },
     {
-     "title": "Palworld",
-     "year": "2024",
-     "lists": 1
+     "title": "Saros",
+     "year": "2026",
+     "lists": 2
     }
    ]
   },
