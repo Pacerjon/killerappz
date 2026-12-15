@@ -3355,6 +3355,256 @@
      "lists": 2
     }
    ]
+  },
+  {
+   "id": "best-of-2026-tv",
+   "title": "Best TV Shows of 2026",
+   "emoji": "📺",
+   "category": "tv",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 show is better?",
+   "critics": {
+    "sources": [
+     "TV Guide",
+     "Time",
+     "TVLine",
+     "The Ringer",
+     "RogerEbert.com",
+     "Consequence",
+     "Inverse",
+     "Complex"
+    ],
+    "listCount": 8
+   },
+   "items": [
+    {
+     "title": "Widow's Bay",
+     "year": "2026",
+     "lists": 7
+    },
+    {
+     "title": "The Pitt",
+     "year": "2025",
+     "lists": 7
+    },
+    {
+     "title": "Furious",
+     "year": "2026",
+     "lists": 6
+    },
+    {
+     "title": "Industry",
+     "year": "2020",
+     "lists": 5
+    },
+    {
+     "title": "The Lowdown",
+     "year": "2025",
+     "lists": 5
+    },
+    {
+     "title": "A Knight of the Seven Kingdoms",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "Adults",
+     "year": "2025",
+     "lists": 5
+    },
+    {
+     "title": "Carrie",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "Lanterns",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "Interview with the Vampire",
+     "year": "2022",
+     "lists": 4
+    },
+    {
+     "title": "East of Eden",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "The Fall and Rise of Reggie Dinkins",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Hacks",
+     "year": "2021",
+     "lists": 4
+    },
+    {
+     "title": "Wonder Man",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Cupertino",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "The Diplomat",
+     "year": "2023",
+     "lists": 3
+    },
+    {
+     "title": "The Body",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "The Comeback",
+     "year": "2005",
+     "lists": 3
+    },
+    {
+     "title": "Margo's Got Money Troubles",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "The Bear",
+     "year": "2022",
+     "lists": 2
+    }
+   ]
+  },
+  {
+   "id": "best-of-2026-games",
+   "title": "Best Games of 2026",
+   "emoji": "🎮",
+   "category": "games",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 game is better?",
+   "critics": {
+    "sources": [
+     "Time",
+     "Associated Press",
+     "The Game Awards",
+     "The Ringer",
+     "GamesRadar+",
+     "Digital Trends",
+     "Creative Bloq",
+     "Collider"
+    ],
+    "listCount": 8
+   },
+   "items": [
+    {
+     "title": "Grand Theft Auto VI",
+     "year": "2026",
+     "lists": 8
+    },
+    {
+     "title": "Resident Evil Requiem",
+     "year": "2026",
+     "lists": 8
+    },
+    {
+     "title": "Control Resonant",
+     "year": "2026",
+     "lists": 7
+    },
+    {
+     "title": "007 First Light",
+     "year": "2026",
+     "lists": 6
+    },
+    {
+     "title": "Pragmata",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "The Legend of Zelda: Ocarina of Time",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "The Blood of Dawnwalker",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Phantom Blade Zero",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Mina the Hollower",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Big Walk",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Crimson Desert",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Pokémon Pokopia",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Forza Horizon 6",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Star Wars Zero Company",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Cairn",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Star Wars: Galactic Racer",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Mewgenics",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Fire Emblem: Fortune's Weave",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Castlevania: Belmont's Curse",
+     "year": "2026",
+     "lists": 1
+    },
+    {
+     "title": "Palworld",
+     "year": "2024",
+     "lists": 1
+    }
+   ]
   }
  ],
  "templates": {
