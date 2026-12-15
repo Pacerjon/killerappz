@@ -3605,6 +3605,266 @@
      "lists": 1
     }
    ]
+  },
+  {
+   "id": "best-of-2026-albums",
+   "title": "Best Albums of 2026",
+   "emoji": "💿",
+   "category": "music",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 album is better?",
+   "critics": {
+    "sources": [
+     "Stereogum",
+     "NPR Music",
+     "The Ringer",
+     "The FADER",
+     "Time Out",
+     "Associated Press",
+     "Complex",
+     "The Line of Best Fit",
+     "Consequence"
+    ],
+    "listCount": 9
+   },
+   "items": [
+    {
+     "title": "Popstar",
+     "byline": "Tinashe",
+     "year": "2026",
+     "lists": 9
+    },
+    {
+     "title": "you seem pretty sad for a girl so in love",
+     "byline": "Olivia Rodrigo",
+     "year": "2026",
+     "lists": 8
+    },
+    {
+     "title": "Music, Fashion, Film",
+     "byline": "Charli xcx",
+     "year": "2026",
+     "lists": 8
+    },
+    {
+     "title": "Lost Weekend",
+     "byline": "Phoebe Bridgers",
+     "year": "2026",
+     "lists": 7
+    },
+    {
+     "title": "U",
+     "byline": "underscores",
+     "year": "2026",
+     "lists": 6
+    },
+    {
+     "title": "Cry Baby",
+     "byline": "Vince Staples",
+     "year": "2026",
+     "lists": 6
+    },
+    {
+     "title": "An Undying Love for a Burning World",
+     "byline": "Neurosis",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "URGH",
+     "byline": "Mandy, Indiana",
+     "year": "2026",
+     "lists": 5
+    },
+    {
+     "title": "WOR$T GIRL IN AMERICA",
+     "byline": "Slayyyter",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "new avatar",
+     "byline": "Kelela",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "IT'S BEEN AWFUL",
+     "byline": "Isaiah Rashad",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Dopamine Chamber",
+     "byline": "Fontaines D.C.",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Emotional Junglist",
+     "byline": "Nia Archives",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Singin' to an Empty Chair",
+     "byline": "Ratboys",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "you made me / skin on linen",
+     "byline": "PISS",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "fata morgana",
+     "byline": "L'Rain",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Train on the Island",
+     "byline": "Aldous Harding",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "It Goes On",
+     "byline": "Westside Cowboy",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Inferno",
+     "byline": "Boards of Canada",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Pugnello",
+     "byline": "Gilla Band",
+     "year": "2026",
+     "lists": 3
+    }
+   ]
+  },
+  {
+   "id": "best-of-2026-comics",
+   "title": "Best Comics of 2026",
+   "emoji": "💥",
+   "category": "comics",
+   "start": "12-01",
+   "end": "01-31",
+   "until": "2027-01-31",
+   "question": "Which 2026 comic is better?",
+   "critics": {
+    "sources": [
+     "The A.V. Club",
+     "Publishers Weekly",
+     "Comic Book Herald",
+     "The Beat",
+     "IGN",
+     "New York Public Library",
+     "Book Riot"
+    ],
+    "listCount": 7
+   },
+   "items": [
+    {
+     "title": "Charity and Sylvia",
+     "byline": "Tillie Walden",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "The Dissidents",
+     "byline": "Derf Backderf",
+     "year": "2026",
+     "lists": 4
+    },
+    {
+     "title": "Absolute Wonder Woman",
+     "byline": "Kelly Thompson",
+     "year": "2024",
+     "lists": 3
+    },
+    {
+     "title": "The Nightingales",
+     "byline": "Emil Wilson",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Bury Me Already",
+     "byline": "Julia Wertz",
+     "year": "2026",
+     "lists": 3
+    },
+    {
+     "title": "Beneath the Trees Where Nobody Sees: Rites of Spring",
+     "byline": "Patrick Horvath",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Concrete: Stars Over Sand",
+     "byline": "Paul Chadwick",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Heaven",
+     "byline": "Katie Skelly",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "A Ghost Arm Made of Angry Ghosts",
+     "byline": "Oliver Mertz",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Spoke",
+     "byline": "Kat Leyh",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Metadoggoz",
+     "byline": "Bérénice Motais de Narbonne",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Bedford Street",
+     "byline": "Ross Murray",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Uri Tupka and the Gods",
+     "byline": "Mike Mignola",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Death Metal Duck",
+     "byline": "Justin Heggs",
+     "year": "2026",
+     "lists": 2
+    },
+    {
+     "title": "Everything Dead and Dying",
+     "byline": "Tate Brombal",
+     "year": "2026",
+     "lists": 2
+    }
+   ]
   }
  ],
  "templates": {
