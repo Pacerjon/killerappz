@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-14T12:16:52.203578+00:00",
+ "generated": "2026-12-15T12:15:58.080173+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0CNKXHGZT-2026-12-15",
+   "store": "amazon",
+   "asin": "B0CNKXHGZT",
+   "ebay_item_id": null,
+   "board": "home",
+   "category": "TOOLS",
+   "title": "48% Off Craftsman 262-Piece Mechanic Tool Set - $129",
+   "summary": "Craftsman 262-piece mechanic tool set with a 3-drawer VERSASTACK box, SAE and metric sockets, wrenches, hex keys and a lifetime warranty. $129 vs $249 list, 48% off.",
+   "price": 129.0,
+   "list_price": 249.0,
+   "pct_off": 48.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/415tEbaPEsL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0CNKXHGZT?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0CNKXHGZT.html?src=app",
+   "price_checked": "2026-12-15T07:15:00-05:00",
+   "posted": "2026-12-15T12:15:58.036836+00:00",
+   "app_category": null
+  },
   {
    "id": "B08CXGYW1Q-2026-12-14",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B0GKBFFRBW.html?src=app",
    "price_checked": "2026-12-01T07:17:00-05:00",
    "posted": "2026-12-01T12:17:48.662364+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0DZ2SK7T2-2026-11-30",
-   "store": "amazon",
-   "asin": "B0DZ2SK7T2",
-   "ebay_item_id": null,
-   "board": "travel",
-   "category": "LUGGAGE",
-   "title": "58% Off Samsonite Freeform 2-Piece Hardside Luggage Set - $199.99",
-   "summary": "Samsonite Freeform carry-on plus large checked spinner set with a scratch-resistant hardshell, dual spinner wheels and a TSA lock. $199.99 vs $479.98 list. Limited-time deal.",
-   "price": 199.99,
-   "list_price": 479.98,
-   "pct_off": 58.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41adZY4OC4L._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0DZ2SK7T2?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0DZ2SK7T2.html?src=app",
-   "price_checked": "2026-11-30T07:18:00-05:00",
-   "posted": "2026-11-30T12:18:37.157965+00:00",
    "app_category": null
   }
  ]
