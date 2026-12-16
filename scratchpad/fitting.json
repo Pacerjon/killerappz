@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-16",
+  "groups": {
+    "irons-players": {"label": "Players cavity back irons", "suffix": "irons", "models": ["Titleist T100", "Mizuno Pro", "Srixon ZXi7", "TaylorMade P770", "Ping Blueprint S"]},
+    "irons-pd": {"label": "Players distance irons", "suffix": "irons", "models": ["TaylorMade P790", "Titleist T200", "Srixon ZXi5", "Mizuno JPX 925 Forged", "PXG 0311 P Gen8", "Takomo 201 MKII"]},
+    "irons-gi": {"label": "Game improvement irons", "suffix": "irons", "models": ["Titleist T350", "Ping G440", "Srixon ZXiR", "Mizuno JPX 925 Hot Metal", "Callaway Quantum Max", "Cobra King", "TaylorMade Qi Max", "Takomo 101 MKII"]},
+    "irons-sgi": {"label": "Super game improvement irons", "suffix": "irons", "models": ["Ping G740", "Callaway Quantum Max OS", "Cobra King Max", "TaylorMade Qi Max HL", "Srixon ZXiR HL", "Tour Edge Hot Launch Max D"]},
+    "hybrids": {"label": "Hybrids", "suffix": "hybrid", "models": ["Ping G440", "TaylorMade Qi4D", "Callaway Quantum Max", "Cobra Optm", "Titleist GT2", "Mizuno JPX One"]},
+    "fairways": {"label": "7 woods and hybrids", "suffix": "7 wood", "models": ["Ping G440", "TaylorMade Qi4D Max", "Callaway Quantum Max", "Cobra Optm Max", "Titleist GT2"]},
+    "wedges": {"label": "Wedges", "suffix": "wedge", "models": ["Titleist Vokey SM11", "Ping S259", "Cleveland RTX 6 ZipCore", "Callaway Opus", "TaylorMade Milled Grind"]},
+    "wedges-forgiving": {"label": "Forgiving wedges", "suffix": "wedge", "models": ["Cleveland CBX 4 ZipCore", "Callaway Mack Daddy CB", "Ping Glide", "Titleist Vokey SM11"]},
+    "driver-forgiving": {"label": "Forgiving drivers", "suffix": "driver", "models": ["Ping G440 Max", "TaylorMade Qi4D Max", "Callaway Quantum Max", "Cobra Optm Max-K", "Titleist GT2", "Mizuno JPX One"]},
+    "driver-draw": {"label": "Draw drivers", "suffix": "driver", "models": ["Callaway Quantum Max D", "Cobra Optm Max-D", "Ping G440 SFT"]},
+    "driver-lowspin": {"label": "Lower spin drivers", "suffix": "driver", "models": ["TaylorMade Qi4D LS", "Callaway Quantum Triple Diamond", "Cobra Optm LS", "Titleist GT3", "Ping G440 LST"]},
+    "putter-mallet": {"label": "Face-balanced mallets", "suffix": "putter", "models": ["Scotty Cameron Phantom 7", "Odyssey Ai-Dual", "TaylorMade Spider Tour", "L.A.B. Golf Mezz.1 Max", "Ping Tyne"]},
+    "putter-slight": {"label": "Slight toe hang putters", "suffix": "putter", "models": ["Scotty Cameron Phantom 5", "Ping Anser 2", "Odyssey White Hot OG #1 Wide", "TaylorMade TP Reserve"]},
+    "putter-blade": {"label": "Toe-hang blades", "suffix": "putter", "models": ["Scotty Cameron Newport 2", "Ping Anser", "Odyssey White Hot OG #1", "TaylorMade TP Juno", "Bettinardi BB1"]},
+    "grips": {"label": "Grips", "suffix": "grips", "models": ["Golf Pride Tour Velvet", "Golf Pride MCC", "Lamkin Crossline", "Winn Dri-Tac"]},
+    "ball-tour": {"label": "Urethane tour balls", "suffix": "golf balls", "models": ["Titleist Pro V1", "TaylorMade TP5", "Callaway Chrome Tour", "Srixon Z-Star", "Bridgestone Tour B X"]},
+    "ball-softtour": {"label": "Softer urethane balls", "suffix": "golf balls", "models": ["Titleist Pro V1", "Bridgestone Tour B RXS", "Callaway Chrome Soft", "Srixon Q-Star Tour", "TaylorMade Tour Response"]},
+    "ball-value": {"label": "Value urethane balls", "suffix": "golf balls", "models": ["Srixon Q-Star Tour", "Kirkland Signature", "Maxfli Tour", "TaylorMade Tour Response", "Vice Pro"]},
+    "ball-soft": {"label": "Soft low-compression balls", "suffix": "golf balls", "models": ["Callaway Supersoft", "Srixon Soft Feel", "Titleist TruFeel", "Wilson Duo Soft"]},
+    "womens": {"label": "Women's clubs", "suffix": "women's", "models": ["Callaway Reva", "Ping G Le", "TaylorMade Kalea", "Cobra Air-X", "Cleveland Launcher XL Halo"]},
+    "junior": {"label": "Junior sets", "suffix": "junior golf set", "models": ["U.S. Kids Golf", "Callaway XJ", "Ping Prodi G", "Cobra King JR", "TaylorMade Team TaylorMade"]}
+  }
+}
