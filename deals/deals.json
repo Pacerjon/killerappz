@@ -1270,5 +1270,25 @@
   "price_checked": "2026-12-16T07:15:00-05:00",
   "date": "2026-12-16T12:15:59.859730+00:00",
   "pubDate": "Wed, 16 Dec 2026 12:15:59 +0000"
+ },
+ {
+  "board": "kitchen",
+  "asin": "ebay-116159655778",
+  "store": "ebay",
+  "title": "58% Off KitchenAid 6 Qt Bowl-Lift Stand Mixer (Certified Refurbished) - $230",
+  "description": "KitchenAid 6 quart bowl-lift stand mixer, certified refurbished and sold by the KitchenAid Official Store with a 2-year warranty and free returns. $229.99 vs $549.99 previous price, 58% off. #eBayDeals #CommissionsEarned",
+  "link": "https://www.ebay.com/itm/116159655778?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=site&toolid=10001&mkevt=1",
+  "image": "https://i.ebayimg.com/images/g/NasAAeSwK6FrGzCC/s-l1600.jpg",
+  "social": "\u26a1[KITCHEN] 58% off - KitchenAid 6 Qt Bowl-Lift Stand Mixer (eBay)\n$229.99 (Was $549.99) - Certified Refurbished\nhttps://killerappz.dev/deals/ebay-116159655778.html?src=social\n#eBayDeals #CommissionsEarned",
+  "social_link": "https://killerappz.dev/deals/ebay-116159655778.html?src=social",
+  "price": 229.99,
+  "list_price": 549.99,
+  "pct_off": 58.0,
+  "category": "KITCHEN",
+  "coupon": false,
+  "condition": "Certified Refurbished",
+  "price_checked": "2026-12-16T07:20:00-05:00",
+  "date": "2026-12-16T12:16:49.833997+00:00",
+  "pubDate": "Wed, 16 Dec 2026 12:16:49 +0000"
  }
 ]
