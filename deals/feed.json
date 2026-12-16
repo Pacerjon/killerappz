@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-15T12:15:58.080173+00:00",
+ "generated": "2026-12-16T12:15:59.927138+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B072YVWBXH-2026-12-16",
+   "store": "amazon",
+   "asin": "B072YVWBXH",
+   "ebay_item_id": null,
+   "board": "home",
+   "category": "BEAUTY",
+   "title": "28% Off AquaSonic Black Series Electric Toothbrush - $35.95",
+   "summary": "AquaSonic Black Series electric toothbrush with 40,000 VPM motor, 4 modes, smart timer, wireless charging, 8 brush heads and a travel case. $35.95 vs $49.95 list, 28% off for a limited time.",
+   "price": 35.95,
+   "list_price": 49.95,
+   "pct_off": 28.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41s76xpucNL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B072YVWBXH?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B072YVWBXH.html?src=app",
+   "price_checked": "2026-12-16T07:15:00-05:00",
+   "posted": "2026-12-16T12:15:59.859730+00:00",
+   "app_category": null
+  },
   {
    "id": "B0CNKXHGZT-2026-12-15",
    "store": "amazon",
@@ -491,27 +512,6 @@
    "page": "https://killerappz.dev/deals/B0B89P16MC.html?src=app",
    "price_checked": "2026-12-02T07:16:00-05:00",
    "posted": "2026-12-02T12:17:14.384454+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0GKBFFRBW-2026-12-01",
-   "store": "amazon",
-   "asin": "B0GKBFFRBW",
-   "ebay_item_id": null,
-   "board": "gifts",
-   "category": "TOYS",
-   "title": "25% Off Ticket to Ride Europe Board Game (2026 Refresh) - $37.49",
-   "summary": "Ticket to Ride Europe, the classic train route strategy game for 2 to 5 players, ages 8+. $37.49 vs $49.99 list, a solid pick for holiday family game night.",
-   "price": 37.49,
-   "list_price": 49.99,
-   "pct_off": 25.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41Ud-EfVC8L._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0GKBFFRBW?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0GKBFFRBW.html?src=app",
-   "price_checked": "2026-12-01T07:17:00-05:00",
-   "posted": "2026-12-01T12:17:48.662364+00:00",
    "app_category": null
   }
  ]
