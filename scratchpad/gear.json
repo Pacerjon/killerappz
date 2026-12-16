@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15",
-  "pricesAsOf": "2026-12-15T05:42:24-05:00",
+  "updated": "2026-12-16",
+  "pricesAsOf": "2026-12-16T05:42:08-05:00",
   "deal": {
-    "title": "PuttOUT Premium Pressure Putt Trainer",
+    "title": "Bridgestone Tour B RX Golf Balls, Double Dozen",
     "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B08VWH6Y58?tag=scratchpadgolf-app-20",
-    "imageURL": "https://m.media-amazon.com/images/I/4144QxPkL-L._SL500_.jpg",
-    "category": "Training aids",
-    "group": "Training aids",
-    "price": "$22.49",
-    "asin": "B08VWH6Y58"
+    "url": "https://www.amazon.com/dp/B0F6M47RH9?tag=scratchpadgolf-app-20",
+    "imageURL": "https://m.media-amazon.com/images/I/51furZGT4dL._SL500_.jpg",
+    "category": "Accessories",
+    "group": "Balls",
+    "price": "$60.00",
+    "asin": "B0F6M47RH9"
   },
   "article": {
     "title": "Let your stats plan your practice",
@@ -105,7 +105,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31m2naQ03QL._SL500_.jpg",
       "category": "Clubs",
       "group": "Clubs",
-      "price": "$125.67",
+      "price": "$123.71",
       "asin": "B0BS53WX8J"
     },
     {
@@ -156,7 +156,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31irR74LabL._SL500_.jpg",
       "category": "Apparel",
       "group": "Shoes",
-      "price": "$94.73",
+      "price": "$94.38",
       "asin": "B0CK3FNDDB"
     },
     {
@@ -168,16 +168,6 @@
       "group": "Shoes",
       "price": "$74.38",
       "asin": "B0F3443DDJ"
-    },
-    {
-      "title": "Nike Dri-FIT ADV Club Structured Cap",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0CTKXBZTP?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/31VYQV70CbL._SL500_.jpg",
-      "category": "Apparel",
-      "group": "Hats",
-      "price": "$24.00",
-      "asin": "B0CTKXBZTP"
     },
     {
       "title": "Under Armour Blitzing Stretch Fit Cap",
@@ -206,7 +196,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/410tMGUtBzL._SL500_.jpg",
       "category": "Accessories",
       "group": "Towels",
-      "price": "$8.88",
+      "price": "$8.87",
       "asin": "B07KB75KY8"
     },
     {
