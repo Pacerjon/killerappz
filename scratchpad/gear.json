@@ -1,15 +1,12 @@
 {
-  "updated": "2026-12-16",
-  "pricesAsOf": "2026-12-16T05:42:08-05:00",
+  "updated": "2026-12-17",
+  "pricesAsOf": "2026-12-17T05:42:13-05:00",
   "deal": {
-    "title": "Bridgestone Tour B RX Golf Balls, Double Dozen",
-    "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0F6M47RH9?tag=scratchpadgolf-app-20",
-    "imageURL": "https://m.media-amazon.com/images/I/51furZGT4dL._SL500_.jpg",
-    "category": "Accessories",
-    "group": "Balls",
-    "price": "$60.00",
-    "asin": "B0F6M47RH9"
+    "title": "Scotty Cameron Newport 2 Putter, used and new on eBay",
+    "store": "eBay",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Scotty+Cameron+Newport+2+putter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "category": "Clubs",
+    "group": "Clubs"
   },
   "article": {
     "title": "Let your stats plan your practice",
@@ -105,7 +102,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31m2naQ03QL._SL500_.jpg",
       "category": "Clubs",
       "group": "Clubs",
-      "price": "$123.71",
+      "price": "$126.29",
       "asin": "B0BS53WX8J"
     },
     {
@@ -156,7 +153,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31irR74LabL._SL500_.jpg",
       "category": "Apparel",
       "group": "Shoes",
-      "price": "$94.38",
+      "price": "$94.73",
       "asin": "B0CK3FNDDB"
     },
     {
@@ -196,7 +193,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/410tMGUtBzL._SL500_.jpg",
       "category": "Accessories",
       "group": "Towels",
-      "price": "$8.87",
+      "price": "$8.97",
       "asin": "B07KB75KY8"
     },
     {
@@ -240,26 +237,6 @@
       "group": "Holders",
       "price": "$18.99",
       "asin": "B0H26XT29V"
-    },
-    {
-      "title": "FINGER TEN Leather Scorecard Holder with 2 Pencils",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B08X7JND9P?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41ZUeG6Gi5L._SL500_.jpg",
-      "category": "Accessories",
-      "group": "Holders",
-      "price": "$11.30",
-      "asin": "B08X7JND9P"
-    },
-    {
-      "title": "BIG TEETH Scorecard Holder and Yardage Book Cover",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B081RG9FMB?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41fC8YdpkQL._SL500_.jpg",
-      "category": "Accessories",
-      "group": "Holders",
-      "price": "$11.99",
-      "asin": "B081RG9FMB"
     }
   ],
   "holdersSearch": "https://www.amazon.com/s?k=golf+scorecard+holder&tag=scratchpadgolf-app-20"
