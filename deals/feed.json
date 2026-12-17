@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-16T12:16:49.938183+00:00",
+ "generated": "2026-12-17T12:15:52.537268+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B09F9XMRG5-2026-12-17",
+   "store": "amazon",
+   "asin": "B09F9XMRG5",
+   "ebay_item_id": null,
+   "board": "gifts",
+   "category": "TOYS",
+   "title": "35% Off Ransom Notes Word Magnet Party Game - $25.99",
+   "summary": "Ransom Notes is a party game where you build hilariously terrible sentences from 840 word magnets and 250 prompt cards. Easy to learn in about a minute, for 3 to 6+ players. $25.99 vs. $39.99 list (35% off) at the time of posting.",
+   "price": 25.99,
+   "list_price": 39.99,
+   "pct_off": 35.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/51vNKwmPQLL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B09F9XMRG5?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B09F9XMRG5.html?src=app",
+   "price_checked": "2026-12-17T07:15:00-05:00",
+   "posted": "2026-12-17T12:15:52.455931+00:00",
+   "app_category": null
+  },
   {
    "id": "ebay-116159655778-2026-12-16",
    "store": "ebay",
@@ -491,48 +512,6 @@
    "page": "https://killerappz.dev/deals/B0CSZ7WBYW.html?src=app",
    "price_checked": "2026-12-03T07:15:00-05:00",
    "posted": "2026-12-03T12:16:39.198653+00:00",
-   "app_category": null
-  },
-  {
-   "id": "ebay-278178839832-2026-12-02",
-   "store": "ebay",
-   "asin": null,
-   "ebay_item_id": "278178839832",
-   "board": "home",
-   "category": "HOME",
-   "title": "72% Off Dyson V9 Motorbar Cordless Vacuum (Certified Refurbished) - $170",
-   "summary": "Certified refurbished Dyson V9 Motorbar cordless stick vacuum sold by the Official Dyson Store on eBay. $169.99 vs $599.99 list, with a 2-year warranty and free shipping and returns.",
-   "price": 169.99,
-   "list_price": 599.99,
-   "pct_off": 72.0,
-   "coupon": false,
-   "condition": "Certified Refurbished",
-   "image": "https://i.ebayimg.com/images/g/vxwAAeSwuItq~OcN/s-l1600.jpg",
-   "url": "https://www.ebay.com/itm/278178839832?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=app&toolid=10001&mkevt=1",
-   "page": "https://killerappz.dev/deals/ebay-278178839832.html?src=app",
-   "price_checked": "2026-12-02T07:17:00-05:00",
-   "posted": "2026-12-02T12:17:50.178350+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0B89P16MC-2026-12-02",
-   "store": "amazon",
-   "asin": "B0B89P16MC",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "BEAUTY",
-   "title": "43% Off Shark FlexStyle Air Multi-Styler & Hair Dryer - $199",
-   "summary": "Shark FlexStyle HD430 is a hair dryer and air multi-styler in one, with curling attachments and low-heat drying. $199 vs $349.99 list, 43% off.",
-   "price": 199.0,
-   "list_price": 349.99,
-   "pct_off": 43.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/31ZqPrlwxbL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0B89P16MC?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0B89P16MC.html?src=app",
-   "price_checked": "2026-12-02T07:16:00-05:00",
-   "posted": "2026-12-02T12:17:14.384454+00:00",
    "app_category": null
   }
  ]
