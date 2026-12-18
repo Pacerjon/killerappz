@@ -54,7 +54,7 @@ PAGE = """<!DOCTYPE html>
   <meta property="og:description" content="{desc}">
   <meta property="og:image" content="{image}">
   <meta property="og:type" content="product">
-  <link rel="icon" type="image/png" href="../assets/appicon.png">
+  <link rel="icon" href="../favicon.ico?v=4" sizes="any"><link rel="icon" type="image/svg+xml" href="../assets/killerappz-mark.svg?v=4"><link rel="icon" type="image/png" href="../assets/killerappz-mark-180.png?v=4"><link rel="apple-touch-icon" href="../assets/killerappz-mark-180.png?v=4">
   <link rel="stylesheet" href="../styles.css">
   <style>
     .deal{{max-width:720px;margin:0 auto;padding:32px 16px;text-align:center}}
@@ -135,7 +135,7 @@ def write_index(deals):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daily Amazon Deals | Listworthy</title>
 <meta name="description" content="Hand-picked Amazon deals, updated daily.">
-<link rel="icon" type="image/png" href="../assets/appicon.png"><link rel="stylesheet" href="../styles.css"></head>
+<link rel="icon" href="../favicon.ico?v=4" sizes="any"><link rel="icon" type="image/svg+xml" href="../assets/killerappz-mark.svg?v=4"><link rel="icon" type="image/png" href="../assets/killerappz-mark-180.png?v=4"><link rel="apple-touch-icon" href="../assets/killerappz-mark-180.png?v=4"><link rel="stylesheet" href="../styles.css"></head>
 <body><header class="site-header"><div class="container nav"><a class="brand" href="../index.html"><img class="mark" src="../assets/killerappz-mark.svg" alt="" width="36" height="36"> KillerAppz Labz</a>
 <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button><nav class="nav-links" id="nav"><a href="../index.html">Home</a><a href="../listworthy.html">Listworthy</a><a href="../scratchpad/">Scratch Pad</a><a href="../affiliate.html">Recommends</a><a href="index.html" class="active">Deals</a><a href="../support.html">Support</a></nav></div></header>
 <section><div class="container"><div class="center" style="margin-bottom:30px"><span class="eyebrow">Updated daily</span><h2>Listworthy Daily Deals</h2>
