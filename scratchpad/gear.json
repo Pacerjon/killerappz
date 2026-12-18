@@ -1,12 +1,15 @@
 {
-  "updated": "2026-12-17",
-  "pricesAsOf": "2026-12-17T05:42:13-05:00",
+  "updated": "2026-12-18",
+  "pricesAsOf": "2026-12-18T05:42:13-05:00",
   "deal": {
-    "title": "Scotty Cameron Newport 2 Putter, used and new on eBay",
-    "store": "eBay",
-    "url": "https://www.ebay.com/sch/i.html?_nkw=Scotty+Cameron+Newport+2+putter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-    "category": "Clubs",
-    "group": "Clubs"
+    "title": "Under Armour Drive Fade 2 Spikeless Golf Shoes",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0F3443DDJ?tag=scratchpadgolf-app-20",
+    "imageURL": "https://m.media-amazon.com/images/I/31DajhjFV8L._SL500_.jpg",
+    "category": "Apparel",
+    "group": "Shoes",
+    "price": "$74.38",
+    "asin": "B0F3443DDJ"
   },
   "article": {
     "title": "Let your stats plan your practice",
@@ -153,7 +156,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31irR74LabL._SL500_.jpg",
       "category": "Apparel",
       "group": "Shoes",
-      "price": "$94.73",
+      "price": "$104.46",
       "asin": "B0CK3FNDDB"
     },
     {
@@ -203,7 +206,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/411kvuindfL._SL500_.jpg",
       "category": "Accessories",
       "group": "Tools",
-      "price": "$10.75",
+      "price": "$10.38",
       "asin": "B06XGNHD7B"
     },
     {
