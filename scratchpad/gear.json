@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18",
-  "pricesAsOf": "2026-12-18T05:42:13-05:00",
+  "updated": "2026-12-19",
+  "pricesAsOf": "2026-12-19T05:42:52-05:00",
   "deal": {
-    "title": "Under Armour Drive Fade 2 Spikeless Golf Shoes",
+    "title": "Voice Caddie T11 Pro GPS Golf Watch",
     "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0F3443DDJ?tag=scratchpadgolf-app-20",
-    "imageURL": "https://m.media-amazon.com/images/I/31DajhjFV8L._SL500_.jpg",
-    "category": "Apparel",
-    "group": "Shoes",
-    "price": "$74.38",
-    "asin": "B0F3443DDJ"
+    "url": "https://www.amazon.com/dp/B0D3TKWCDD?tag=scratchpadgolf-app-20",
+    "imageURL": "https://m.media-amazon.com/images/I/41kws1V85yL._SL500_.jpg",
+    "category": "Accessories",
+    "group": "Launch monitors",
+    "price": "$264.99",
+    "asin": "B0D3TKWCDD"
   },
   "article": {
     "title": "Let your stats plan your practice",
@@ -57,16 +57,6 @@
       "group": "Rangefinders",
       "price": "$324.99",
       "asin": "B0GLTR38BD"
-    },
-    {
-      "title": "Voice Caddie SC200Plus Portable Launch Monitor",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B07R8JV36B?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41kLicP-lGL._SL500_.jpg",
-      "category": "Accessories",
-      "group": "Launch monitors",
-      "price": "$161.99",
-      "asin": "B07R8JV36B"
     },
     {
       "title": "Blue Tees Rainmaker Portable Launch Monitor",
@@ -196,7 +186,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/410tMGUtBzL._SL500_.jpg",
       "category": "Accessories",
       "group": "Towels",
-      "price": "$8.97",
+      "price": "$11.99",
       "asin": "B07KB75KY8"
     },
     {
