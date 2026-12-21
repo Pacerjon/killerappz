@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-21T11:38:26.069395+00:00",
+ "generated": "2026-12-21T12:16:49.627724+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0FQFB8FMG-2026-12-21",
+   "store": "amazon",
+   "asin": "B0FQFB8FMG",
+   "ebay_item_id": null,
+   "board": "tech",
+   "category": "AUDIO",
+   "title": "40% Off Apple AirPods Pro 3 Noise Cancelling Earbuds - $149",
+   "summary": "Apple's AirPods Pro 3 add stronger active noise cancellation, spatial audio and up to 8 hours of listening per charge, and they're one of Amazon's top sellers. Now $149, $100 off the $249 list price.",
+   "price": 149.0,
+   "list_price": 249.0,
+   "pct_off": 40.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/218Mmzk0EaL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0FQFB8FMG?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0FQFB8FMG.html?src=app",
+   "price_checked": "2026-12-21T07:15:01-05:00",
+   "posted": "2026-12-21T12:16:49.540692+00:00",
+   "app_category": null
+  },
   {
    "id": "B0GSWJKW1F-2026-12-21",
    "store": "amazon",
@@ -470,27 +491,6 @@
    "page": "https://killerappz.dev/deals/B09M64CDDH.html?src=app",
    "price_checked": "2026-12-08T07:15:08-05:00",
    "posted": "2026-12-08T12:16:53.082218+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0C3TGRLLM-2026-12-07",
-   "store": "amazon",
-   "asin": "B0C3TGRLLM",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "TOOLS",
-   "title": "45% Off DEWALT 20V MAX Cordless Drill Driver Kit - $99",
-   "summary": "DEWALT 20V MAX cordless drill driver kit (DCD777D1) with brushless motor, 2.0 Ah battery and charger, plus a 3 year limited warranty. $99 vs $179 list, 45% off, sold by Amazon.com.",
-   "price": 99.0,
-   "list_price": 179.0,
-   "pct_off": 45.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41B-BDgzOgL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0C3TGRLLM?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0C3TGRLLM.html?src=app",
-   "price_checked": "2026-12-07T07:15:00-05:00",
-   "posted": "2026-12-07T12:16:32.012575+00:00",
    "app_category": null
   }
  ]
