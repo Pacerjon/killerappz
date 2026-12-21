@@ -1,17 +1,20 @@
 {
-  "updated": "2026-12-20",
-  "pricesAsOf": "2026-12-20T09:01:53-05:00",
+  "updated": "2026-12-21",
+  "pricesAsOf": "2026-12-21T05:44:15-05:00",
   "deal": {
-    "title": "Titleist Players 4 Stand Bag, used and new on eBay",
-    "store": "eBay",
-    "url": "https://www.ebay.com/sch/i.html?_nkw=Titleist+Players+4+stand+bag&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "title": "Shot Scope PRO ZR Laser Rangefinder with Adaptive Slope",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0CVQR3CXV?tag=scratchpadgolf-app-20",
+    "imageURL": "https://m.media-amazon.com/images/I/31yfH5XLJaL._SL500_.jpg",
     "category": "Accessories",
-    "group": "Bags"
+    "group": "Rangefinders",
+    "price": "$199.99",
+    "asin": "B0CVQR3CXV"
   },
   "article": {
-    "title": "Let your stats plan your practice",
-    "summary": "Track fairways, greens, putts and scrambling, then let five rounds pick your practice.",
-    "url": "https://killerappz.dev/scratchpad/tips/practice-from-your-stats",
+    "title": "Dial in your pitch distances",
+    "summary": "Three backswing lengths with each wedge turn one number into nine you can trust.",
+    "url": "https://killerappz.dev/scratchpad/tips/pitch-distances-by-backswing",
     "minutes": 3
   },
   "picks": [
@@ -26,14 +29,14 @@
       "asin": "B0DPN7QZ9R"
     },
     {
-      "title": "TaylorMade SpeedSoft Ink Golf Balls, 1 Dozen",
+      "title": "Callaway Supersoft Golf Balls, 1 Dozen",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0F34VVHPK?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41LkKkZPUHL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0DHT5XZR1?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41-OuaFwwIL._SL500_.jpg",
       "category": "Accessories",
       "group": "Balls",
-      "price": "$22.50",
-      "asin": "B0F34VVHPK"
+      "price": "$19.59",
+      "asin": "B0DHT5XZR1"
     },
     {
       "title": "Callaway 300 Pro Slope Laser Rangefinder",
@@ -46,14 +49,24 @@
       "asin": "B01KP195PY"
     },
     {
-      "title": "Bushnell Tour V7 Shift Laser Rangefinder",
+      "title": "Nikon CoolShot Pro III Stabilized Rangefinder",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0GLTR38BD?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41ZbmIY63xL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0DVD5M9LY?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/417S3p9M9tL._SL500_.jpg",
       "category": "Accessories",
       "group": "Rangefinders",
-      "price": "$324.98",
-      "asin": "B0GLTR38BD"
+      "price": "$380.09",
+      "asin": "B0DVD5M9LY"
+    },
+    {
+      "title": "Rapsodo MLM2PRO Launch Monitor with 3 RPT Balls",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HHP8RVJJ?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41MWAzGdqyL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Launch monitors",
+      "price": "$399.99",
+      "asin": "B0HHP8RVJJ"
     },
     {
       "title": "Blue Tees Rainmaker Portable Launch Monitor",
@@ -66,16 +79,6 @@
       "asin": "B0GYDPSG58"
     },
     {
-      "title": "PUTT-A-BOUT Par Three Putting Green, 9 x 3 ft",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B001B6CH0S?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41CW-HplPwL._SL500_.jpg",
-      "category": "Training aids",
-      "group": "Training aids",
-      "price": "$37.45",
-      "asin": "B001B6CH0S"
-    },
-    {
       "title": "Odyssey Putting Mirror Training Aid, 12 Inch",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B07YMJ7ZPM?tag=scratchpadgolf-app-20",
@@ -84,6 +87,16 @@
       "group": "Training aids",
       "price": "$33.36",
       "asin": "B07YMJ7ZPM"
+    },
+    {
+      "title": "Tour Aim 3.0 Aim and Alignment Training Aid",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HDFPR4CG?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31gUNCeJ0cL._SL500_.jpg",
+      "category": "Training aids",
+      "group": "Training aids",
+      "price": "$101.21",
+      "asin": "B0HDFPR4CG"
     },
     {
       "title": "Cleveland RTX 6 Zipcore Wedge, 56 Degree",
@@ -96,14 +109,14 @@
       "asin": "B0BS53WX8J"
     },
     {
-      "title": "Wilson Harmonized Golf Wedge, 56 Degree",
+      "title": "Cobra Tour Trusty Wedge Set, 52/56/60 Degree",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0DX2KX8BF?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/31sov8IY1RL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0G2PV653H?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41hWxoEgWDL._SL500_.jpg",
       "category": "Clubs",
       "group": "Clubs",
-      "price": "$50.99",
-      "asin": "B0DX2KX8BF"
+      "price": "$237.15",
+      "asin": "B0G2PV653H"
     },
     {
       "title": "Used drivers",
@@ -147,14 +160,14 @@
       "asin": "B0CK3FNDDB"
     },
     {
-      "title": "Under Armour Drive Fade 2 Spikeless Golf Shoes",
+      "title": "adidas Tour360 24 Golf Shoes",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0F3443DDJ?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/31DajhjFV8L._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0C67295Q8?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31zuvSs1U7L._SL500_.jpg",
       "category": "Apparel",
       "group": "Shoes",
-      "price": "$123.97",
-      "asin": "B0F3443DDJ"
+      "price": "$170.00",
+      "asin": "B0C67295Q8"
     },
     {
       "title": "Under Armour Blitzing Stretch Fit Cap",
@@ -167,14 +180,14 @@
       "asin": "B09WCTB8ZX"
     },
     {
-      "title": "Jiskan Waffle Microfiber Golf Towels, 3 Pack",
+      "title": "Nike Dri-FIT Club Structured Swoosh Cap",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0F4XF8JKR?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41CeSbSiLzL._SL500_.jpg",
-      "category": "Accessories",
-      "group": "Towels",
-      "price": "$8.99",
-      "asin": "B0F4XF8JKR"
+      "url": "https://www.amazon.com/dp/B0DYLFNLYC?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31+e0nlUz-L._SL500_.jpg",
+      "category": "Apparel",
+      "group": "Hats",
+      "price": "$21.00",
+      "asin": "B0DYLFNLYC"
     },
     {
       "title": "SHANKITGOLF Funny Golf Towel with Clip",
@@ -183,18 +196,18 @@
       "imageURL": "https://m.media-amazon.com/images/I/410tMGUtBzL._SL500_.jpg",
       "category": "Accessories",
       "group": "Towels",
-      "price": "$11.99",
+      "price": "$8.97",
       "asin": "B07KB75KY8"
     },
     {
-      "title": "Callaway 4-in-1 Divot Repair Tool",
+      "title": "MAGOLFIN Magnetic Golf Towel with Pocket",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B06XGNHD7B?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/411kvuindfL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0D49H1MBD?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41C0wyCWHBL._SL500_.jpg",
       "category": "Accessories",
-      "group": "Tools",
-      "price": "$10.38",
-      "asin": "B06XGNHD7B"
+      "group": "Towels",
+      "price": "$9.99",
+      "asin": "B0D49H1MBD"
     },
     {
       "title": "Blue Tees 6-in-1 Divot Tool and Ball Marker",
@@ -205,6 +218,16 @@
       "group": "Tools",
       "price": "$17.99",
       "asin": "B0B1LFXC9W"
+    },
+    {
+      "title": "Callaway 4-in-1 Divot Tool with Magnetic Marker",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DPLC8D3K?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31oAZRyqWbL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Tools",
+      "price": "$10.38",
+      "asin": "B0DPLC8D3K"
     }
   ],
   "holders": [
@@ -221,12 +244,32 @@
     {
       "title": "CRAFTSMAN GOLF Scorecard and Yardage Book Holder",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0H26XT29V?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/517QnjBu1nL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B081DSRJS2?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/31F-CGQZCYL._SL500_.jpg",
       "category": "Accessories",
       "group": "Holders",
-      "price": "$18.99",
-      "asin": "B0H26XT29V"
+      "price": "$15.99",
+      "asin": "B081DSRJS2"
+    },
+    {
+      "title": "FINGER TEN Scorecard Holder with 2 Pencils",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B08X7JND9P?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41ZUeG6Gi5L._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Holders",
+      "price": "$11.30",
+      "asin": "B08X7JND9P"
+    },
+    {
+      "title": "BIG TEETH Scorecard Holder and Yardage Book Cover",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B081RG9FMB?tag=scratchpadgolf-app-20",
+      "imageURL": "https://m.media-amazon.com/images/I/41fC8YdpkQL._SL500_.jpg",
+      "category": "Accessories",
+      "group": "Holders",
+      "price": "$11.99",
+      "asin": "B081RG9FMB"
     }
   ],
   "holdersSearch": "https://www.amazon.com/s?k=golf+scorecard+holder&tag=scratchpadgolf-app-20"
