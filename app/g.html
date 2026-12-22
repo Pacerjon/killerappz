@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Gift list on Listworthy</title>
+<meta name="description" content="A gift list on Listworthy. Pick what you'll get, no app needed.">
+<meta property="og:title" content="Gift list on Listworthy">
+<meta property="og:description" content="Pick what you'll get so nobody buys the same thing. No app needed.">
+<meta property="og:image" content="https://killerappz.dev/assets/appicon@2x.png">
+<link rel="apple-touch-icon" href="/assets/appicon.png">
+<style>
+  :root { --paper:#140D0D; --card:#241819; --line:#3A2E2E; --cream:#F3EBC8; --ink:#F6EFE6; --muted:#B9AAA2; --ox:#7A1315; --gold:#E9C46A; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink);
+         font:16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         display:flex; justify-content:center; padding:24px 16px calc(24px + env(safe-area-inset-bottom)); }
+  main { width:100%; max-width:440px; }
+  .center { text-align:center; }
+  img.logo { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size:26px; line-height:1.15; margin:14px 0 4px; }
+  p { color:var(--muted); margin:0 0 18px; }
+  .meta { color:var(--muted); font-size:14px; margin:0 0 18px; }
+  .status { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+            padding:4px 10px; border-radius:20px; background:var(--card); color:var(--muted); }
+  .status.live::before { content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:#5FD38D; margin-right:6px; vertical-align:1px; }
+  .tip { color:var(--muted); font-size:13px; text-align:center; margin:4px 0 22px; }
+  .btn { display:block; width:100%; padding:15px; border-radius:28px; font-weight:700; font-size:17px; text-align:center;
+         text-decoration:none; border:0; font-family:inherit; cursor:pointer; }
+  .primary { background:var(--cream); color:#5C1414; }
+  .ghost { background:var(--card); color:var(--ink); border:1px solid var(--line); }
+  .made { margin-top:28px; padding:18px; border-radius:18px; background:var(--card); text-align:center; }
+  .made p { margin:6px 0 14px; }
+  .sheet { position:fixed; inset:0; background:rgba(0,0,0,.6); display:none; align-items:flex-end; justify-content:center; padding:16px; }
+  .sheet.on { display:flex; }
+  .panel { width:100%; max-width:440px; background:var(--card); border-radius:22px; padding:22px; text-align:center; }
+  .panel input { width:130px; font:800 30px/1 -apple-system, sans-serif; text-align:center; letter-spacing:.12em; text-transform:uppercase;
+                 padding:12px; border-radius:14px; border:2px solid var(--line); background:var(--paper); color:var(--cream); margin:4px 0 16px; }
+  .panel .btn { margin-top:8px; }
+  .err { color:#F2A3A3; text-align:center; font-size:14px; min-height:20px; margin:6px 0; }
+  [hidden] { display:none !important; }
+  .gift { display:flex; gap:12px; background:var(--card); border:2px solid var(--line); border-radius:18px; padding:12px; margin:0 0 10px; }
+  .gift.mine { border-color:var(--cream); }
+  .gift.off .pic, .gift.off .t { opacity:.55; }
+  .pic { width:64px; height:64px; border-radius:12px; object-fit:cover; background:#fff; flex:none; }
+  .ph { background:#3A2E2E; display:flex; align-items:center; justify-content:center; font-size:28px; }
+  .body { flex:1; min-width:0; }
+  .t { font-weight:700; font-size:17px; line-height:1.25; overflow-wrap:anywhere; }
+  .s { color:var(--muted); font-size:14px; margin-top:3px; }
+  .s a { color:var(--cream); }
+  .for { display:inline-block; background:var(--ox); color:var(--cream); font-size:12px; font-weight:700; border-radius:10px; padding:2px 8px; margin-top:6px; }
+  .act { display:flex; align-items:center; gap:10px; margin-top:10px; flex-wrap:wrap; }
+  .get { min-height:44px; padding:0 18px; border-radius:22px; border:0; background:var(--cream); color:#5C1414; font-family:inherit; font-size:16px; font-weight:700; cursor:pointer; }
+  .undo { min-height:44px; padding:0 16px; border-radius:22px; border:1px solid var(--line); background:transparent; color:var(--ink); font-size:15px; font-family:inherit; cursor:pointer; }
+  .get:disabled, .undo:disabled { opacity:.5; cursor:default; }
+  .who { font-weight:700; font-size:15px; }
+  .link { background:none; border:0; color:var(--cream); font:inherit; font-size:13px; text-decoration:underline; padding:8px 4px; cursor:pointer; }
+</style>
+</head>
+<body>
+<main>
+  <!-- 6.2 shared gift list: killerappz.dev/g/CODE or /app/g.html#CODE -->
+  <div class="center">
+    <img class="logo" src="/assets/appicon@2x.png" alt="Listworthy app icon">
+    <h1 id="title">Loading the list…</h1>
+    <div class="meta" id="meta"></div>
+  </div>
+  <div class="tip" id="tip"></div>
+  <div class="err" id="err" role="status"></div>
+  <div id="gifts"></div>
+  <div class="tip" id="me" hidden></div>
+  <div class="made">
+    <strong>Made with Listworthy</strong>
+    <p>Gift lists, watchlists, top 10s. Make your own and share it with anyone.</p>
+    <a class="btn primary" href="https://apps.apple.com/us/app/listworthy/id6752911163?pt=128166069&amp;ct=web-gifts&amp;mt=8">Get Listworthy free</a>
+  </div>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="panel">
+    <strong id="sheetTitle" style="font-size:19px">Your initials?</strong>
+    <p style="margin:6px 0 10px" id="sheetWhy"></p>
+    <input id="ini" maxlength="3" autocomplete="off" autocapitalize="characters" inputmode="text" placeholder="ABC" aria-label="Your initials, up to 3 letters">
+    <button class="btn primary" id="iniGo">Save</button>
+    <button class="btn ghost" id="iniSkip">Skip</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var CODE_RE = /^[A-HJ-NP-Z2-9]{6}$/;
+  var pathCode = (location.pathname.match(/^\/g\/([A-Za-z0-9]{6})\/?$/) || [])[1];
+  var code = (pathCode || location.hash.slice(1)).toUpperCase();
+  var qs = new URLSearchParams(location.search);
+  var API = pathCode ? '/api' : 'https://listworthy-api.p64v82hm72.workers.dev/api';
+  if (/^localhost$|^127\.0\.0\.1$/.test(location.hostname) && qs.get('api')) API = qs.get('api');
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML.replace(/"/g, '&quot;'); }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  // Remembers this browser, so only the person who claimed a gift can undo it.
+  var voter = store('lw.voter');
+  if (!voter || !/^[A-Za-z0-9-]{16,64}$/.test(voter)) {
+    voter = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+      : Array.from({ length: 32 }, function () { return 'abcdef0123456789'[Math.floor(Math.random() * 16)]; }).join('');
+    store('lw.voter', voter);
+  }
+  var state = null, pending = null, busy = false, over = false, asked = false;
+
+  if (!CODE_RE.test(code)) { gone(); return; }
+
+  function site(url) {
+    try { return new URL(url).hostname.replace(/^www\./, ''); } catch (e) { return ''; }
+  }
+
+  function row(g) {
+    var cls = 'gift' + (g.mine ? ' mine' : '') + (!g.mine && (g.claimed || g.done) ? ' off' : '');
+    var act;
+    if (g.mine) {
+      act = '<span class="who">' + (g.removed ? 'You claimed this. It’s no longer on the list.' : 'You’re getting this') + '</span>' +
+            '<button class="undo" data-act="unclaim" data-id="' + esc(g.id) + '" aria-label="Undo, ' + esc(g.title) + '">Undo</button>';
+    } else if (g.claimed) {
+      act = '<span class="who">' + (g.initials ? esc(g.initials) + ' is getting this' : 'Someone is getting this') + '</span>';
+    } else if (g.done) {
+      act = '<span class="who">Already bought</span>';
+    } else {
+      act = '<button class="get" data-act="claim" data-id="' + esc(g.id) + '" aria-label="I’ll get this, ' + esc(g.title) + '">I’ll get this</button>';
+    }
+    var bits = [];
+    if (g.price) bits.push(esc(g.price));
+    if (g.url) bits.push('<a href="' + esc(g.url) + '" target="_blank" rel="noopener nofollow">View on ' + esc(site(g.url)) + '</a>');
+    return '<div class="' + cls + '">' +
+      (g.image ? '<img class="pic" src="' + esc(g.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="pic ph" aria-hidden="true">🎁</div>') +
+      '<div class="body"><div class="t">' + esc(g.title) + '</div>' +
+      (bits.length ? '<div class="s">' + bits.join(' · ') + '</div>' : '') +
+      (g.for ? '<span class="for">For ' + esc(g.for) + '</span>' : '') +
+      '<div class="act">' + act + '</div></div></div>';
+  }
+
+  function render(s) {
+    if (over) return;
+    if (s.gone) { gone(); return; }
+    state = s;
+    $('title').textContent = s.title;
+    document.title = s.title + ' · Listworthy gift list';
+    var open = s.items.filter(function (g) { return !g.claimed && !g.done && !g.removed; }).length;
+    $('meta').textContent = s.total + (s.total === 1 ? ' gift · ' : ' gifts · ') + open + ' still open';
+    $('tip').textContent = !s.total ? 'Nothing on this list yet.'
+      : s.mode === 'wish' ? 'Tap what you’ll get, so nobody buys it twice. The app won’t show the list’s owner which gifts are taken.'
+      : 'Tap what you’ll get. Everyone with this link sees who has what.';
+    // A live update mustn't lose the button someone is on.
+    var at = document.activeElement && document.activeElement.getAttribute('data-id');
+    $('gifts').innerHTML = s.items.map(row).join('');
+    if (at) { var b = $('gifts').querySelector('[data-id="' + at + '"]'); if (b) b.focus({ preventScroll: true }); }
+    $('gifts').querySelectorAll('img.pic').forEach(function (i) {
+      i.onerror = function () { var d = document.createElement('div'); d.className = 'pic ph'; d.textContent = '🎁'; d.setAttribute('aria-hidden', 'true'); i.replaceWith(d); };
+    });
+    whoami();
+  }
+
+  function whoami() {
+    var mine = state && state.items.some(function (g) { return g.mine; });
+    var ini = store('lw.initials');
+    $('me').hidden = !mine;
+    if (mine) $('me').innerHTML = (ini ? 'You’re shown as ' + esc(ini) + '.' : 'You’re shown as “Someone”.') +
+      ' <button class="link" id="chg">Change initials</button><br>Undo works in this browser only.';
+  }
+
+  $('gifts').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-act]');
+    if (!b || !state || busy || over) return;
+    var id = b.getAttribute('data-id');
+    if (b.getAttribute('data-act') === 'unclaim') { send('unclaim', id); return; }
+    if (store('lw.initials') === null && !asked) { pending = [id]; openSheet(); return; }
+    send('claim', id);
+  });
+  $('me').addEventListener('click', function (e) {
+    if (e.target.id !== 'chg') return;
+    pending = state.items.filter(function (g) { return g.mine && !g.removed; }).map(function (g) { return g.id; });
+    openSheet();
+  });
+
+  function openSheet() {
+    $('sheetWhy').textContent = state.mode === 'wish'
+      ? 'Shown to other people with this link, next to the gifts you’re getting. Up to 3 letters.'
+      : 'So everyone can see who’s getting what. Up to 3 letters.';
+    $('ini').value = store('lw.initials') || '';
+    $('sheet').classList.add('on');
+    setTimeout(function () { $('ini').focus(); }, 50);
+  }
+  function closeSheet(initials) {
+    $('sheet').classList.remove('on');
+    asked = true;
+    var ids = pending || []; pending = null;
+    if (initials === null) return;
+    store('lw.initials', initials); mineIni = initials;
+    ids.reduce(function (p, id) { return p.then(function () { return send('claim', id); }); }, Promise.resolve()).then(whoami);
+  }
+  var mineIni = store('lw.initials') || '';
+  $('ini').addEventListener('input', function () { this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3); });
+  $('iniGo').addEventListener('click', function () { closeSheet($('ini').value); });
+  $('iniSkip').addEventListener('click', function () { closeSheet(store('lw.initials') || ''); });
+  $('sheet').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target.id === 'ini') closeSheet($('ini').value);
+    if (e.key === 'Escape') { asked = false; pending = null; $('sheet').classList.remove('on'); }
+  });
+
+  function send(action, id) {
+    busy = true; $('err').textContent = '';
+    return fetch(API + '/gifts/' + code + '/' + action, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-LW-Voter': voter },
+      body: JSON.stringify({ item: id, initials: mineIni })
+    }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok, status: r.status, d: d || {} }; }); })
+      .then(function (r) {
+        if (r.ok) { render(r.d); return; }
+        if (r.d.error === 'no such list') { gone(); return; }
+        if (r.d.state) render(r.d.state);
+        $('err').textContent = r.d.error === 'taken' ? 'Someone just claimed that one.'
+          : r.d.error === 'bought' ? 'That one’s already bought.'
+          : r.d.error === 'not on the list' ? 'That gift was just taken off the list.'
+          : r.status === 429 ? 'Too many taps. Try again in a minute.' : 'That didn’t go through. Try again.';
+      })
+      .catch(function () { $('err').textContent = 'No connection. Try again.'; })
+      .then(function () { busy = false; });
+  }
+
+  function load() {
+    return fetch(API + '/gifts/' + code + '?voter=' + encodeURIComponent(voter))
+      .then(function (r) {
+        if (r.status === 404) { gone(); throw 0; }
+        if (!r.ok) throw 1;
+        return r.json();
+      }).then(render);
+  }
+
+  function gone() {
+    over = true; state = null;
+    $('sheet').classList.remove('on');
+    $('title').textContent = 'This list isn’t shared anymore';
+    $('meta').textContent = '';
+    $('tip').textContent = 'The person who made it stopped sharing, or the link is wrong. Ask them for a new link.';
+    $('err').textContent = ''; $('gifts').innerHTML = ''; $('me').hidden = true;
+  }
+
+  // Live changes: WebSocket, with a slow poll as a backup.
+  var ws, retry = 1000;
+  function connect() {
+    if (over || !('WebSocket' in window)) return;
+    var base = API.charAt(0) === '/' ? location.origin.replace(/^http/, 'ws') + API : API.replace(/^http/, 'ws');
+    try { ws = new WebSocket(base + '/gifts/' + code + '/live?voter=' + encodeURIComponent(voter)); } catch (e) { return; }
+    ws.onmessage = function (e) { try { render(JSON.parse(e.data)); retry = 1000; } catch (_) {} };
+    ws.onclose = function () { if (over) return; setTimeout(connect, retry); retry = Math.min(retry * 2, 30000); };
+  }
+  setInterval(function () {
+    if (over || document.hidden || (ws && ws.readyState === 1)) return;
+    load().catch(function () {});
+  }, 15000);
+  document.addEventListener('visibilitychange', function () { if (!over && !document.hidden) load().catch(function () {}); });
+
+  load().then(connect).catch(function (e) {
+    if (e === 0) return;
+    $('title').textContent = 'Gift list';
+    $('err').textContent = 'Couldn’t load the list. Check your connection.';
+    setTimeout(connect, 3000);
+  });
+})();
+</script>
+</body>
+</html>
