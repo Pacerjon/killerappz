@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "pricesAsOf": "2026-12-22T05:42:20-05:00",
+  "pricesAsOf": "2026-12-22T11:18:39-05:00",
   "deal": {
     "title": "Orange Whip Swing Trainer, used and new on eBay",
     "store": "eBay",
@@ -19,21 +19,81 @@
       "title": "Titleist Pro V1 Golf Balls, 1 Dozen",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0DPN7QZ9R?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/31bPsWm1ecL._SL500_.jpg",
       "category": "Accessories",
       "group": "Balls",
+      "asin": "B0DPN7QZ9R",
       "price": "$52.99",
-      "asin": "B0DPN7QZ9R"
+      "imageURL": "https://m.media-amazon.com/images/I/31bPsWm1ecL._SL500_.jpg"
     },
     {
       "title": "Callaway Supersoft Golf Balls, 1 Dozen",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0DHT5XZR1?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41-OuaFwwIL._SL500_.jpg",
       "category": "Accessories",
       "group": "Balls",
+      "asin": "B0DHT5XZR1",
       "price": "$19.59",
-      "asin": "B0DHT5XZR1"
+      "imageURL": "https://m.media-amazon.com/images/I/41-OuaFwwIL._SL500_.jpg"
+    },
+    {
+      "title": "TaylorMade TP5 Golf Balls, 1 Dozen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FS8VD4NN?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Balls",
+      "asin": "B0FS8VD4NN",
+      "price": "$49.29",
+      "imageURL": "https://m.media-amazon.com/images/I/41jqJRyTNnL._SL500_.jpg"
+    },
+    {
+      "title": "Callaway Chrome Tour 2026 Golf Balls, 1 Dozen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FX3DRY7Q?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Balls",
+      "asin": "B0FX3DRY7Q",
+      "price": "$50.00",
+      "imageURL": "https://m.media-amazon.com/images/I/418A-HzDEXL._SL500_.jpg"
+    },
+    {
+      "title": "Titleist AVX Golf Balls, 1 Dozen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FY3Q2DLN?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Balls",
+      "asin": "B0FY3Q2DLN",
+      "price": "$44.99",
+      "imageURL": "https://m.media-amazon.com/images/I/317qNrewJrL._SL500_.jpg"
+    },
+    {
+      "title": "TaylorMade Tour Response Golf Balls, 1 Dozen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FS92H127?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Balls",
+      "asin": "B0FS92H127",
+      "price": "$42.99",
+      "imageURL": "https://m.media-amazon.com/images/I/41XPmeL+8iL._SL500_.jpg"
+    },
+    {
+      "title": "Srixon Soft Feel Golf Balls, 3 Dozen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0F72FSLBW?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Balls",
+      "asin": "B0F72FSLBW",
+      "price": "$49.99",
+      "imageURL": "https://m.media-amazon.com/images/I/41Zo+6YrnPL._SL500_.jpg"
+    },
+    {
+      "title": "TaylorMade SpeedSoft Ink Golf Balls, 1 Dozen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0F34VVHPK?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Balls",
+      "asin": "B0F34VVHPK",
+      "price": "$22.50",
+      "imageURL": "https://m.media-amazon.com/images/I/41LkKkZPUHL._SL500_.jpg"
     },
     {
       "title": "Callaway 300 Pro Slope Laser Rangefinder",
@@ -52,28 +112,75 @@
       "imageURL": "https://m.media-amazon.com/images/I/417S3p9M9tL._SL500_.jpg",
       "category": "Accessories",
       "group": "Rangefinders",
-      "price": "$380.09",
+      "price": "$379.99",
       "asin": "B0DVD5M9LY"
     },
     {
       "title": "Rapsodo MLM2PRO Launch Monitor with 3 RPT Balls",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0HHP8RVJJ?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41MWAzGdqyL._SL500_.jpg",
       "category": "Accessories",
       "group": "Launch monitors",
+      "asin": "B0HHP8RVJJ",
       "price": "$549.98",
-      "asin": "B0HHP8RVJJ"
+      "imageURL": "https://m.media-amazon.com/images/I/41MWAzGdqyL._SL500_.jpg"
+    },
+    {
+      "title": "Shot Scope LM1 Launch Monitor",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0GP22ZYY5?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Launch monitors",
+      "asin": "B0GP22ZYY5",
+      "price": "$199.99",
+      "imageURL": "https://m.media-amazon.com/images/I/31HQGUPwPCL._SL500_.jpg"
+    },
+    {
+      "title": "Voice Caddie SC4 Pro Launch Monitor",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DK24YKBD?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Launch monitors",
+      "asin": "B0DK24YKBD",
+      "price": "$498.68",
+      "imageURL": "https://m.media-amazon.com/images/I/51Fa95YovBL._SL500_.jpg"
+    },
+    {
+      "title": "Garmin Approach G82 Launch Monitor and GPS",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0GHSG7S6T?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Launch monitors",
+      "asin": "B0GHSG7S6T",
+      "price": "$499.98",
+      "imageURL": "https://m.media-amazon.com/images/I/31+jgpJcb5L._SL500_.jpg"
     },
     {
       "title": "Blue Tees Rainmaker Portable Launch Monitor",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0GYDPSG58?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41g5vVfrp6L._SL500_.jpg",
       "category": "Accessories",
       "group": "Launch monitors",
+      "asin": "B0GYDPSG58",
       "price": "$499.98",
-      "asin": "B0GYDPSG58"
+      "imageURL": "https://m.media-amazon.com/images/I/41g5vVfrp6L._SL500_.jpg"
+    },
+    {
+      "title": "FlightScope Mevo Gen2 Launch Monitor",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FK8M3VLB?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Launch monitors",
+      "asin": "B0FK8M3VLB",
+      "price": "$1,149.00",
+      "imageURL": "https://m.media-amazon.com/images/I/41369UPCR8L._SL500_.jpg"
+    },
+    {
+      "title": "Garmin Approach R10",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=Garmin+Approach+R10+launch+monitor&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Accessories",
+      "group": "Launch monitors"
     },
     {
       "title": "Odyssey Putting Mirror Training Aid, 12 Inch",
@@ -96,24 +203,92 @@
       "asin": "B0HDFPR4CG"
     },
     {
+      "title": "Callaway Elyte 3 Hybrid, Stiff, Right Hand",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DHWJ2H1J?tag=scratchpadgolf-app-20",
+      "category": "Clubs",
+      "group": "Clubs",
+      "asin": "B0DHWJ2H1J",
+      "price": "$175.99",
+      "imageURL": "https://m.media-amazon.com/images/I/31u-9IgeLjL._SL500_.jpg"
+    },
+    {
       "title": "Cleveland RTX 6 Zipcore Wedge, 56 Degree",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0BS53WX8J?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/31m2naQ03QL._SL500_.jpg",
       "category": "Clubs",
       "group": "Clubs",
+      "asin": "B0BS53WX8J",
       "price": "$126.29",
-      "asin": "B0BS53WX8J"
+      "imageURL": "https://m.media-amazon.com/images/I/31m2naQ03QL._SL500_.jpg"
     },
     {
       "title": "Cobra Tour Trusty Wedge Set, 52/56/60 Degree",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0G2PV653H?tag=scratchpadgolf-app-20",
-      "imageURL": "https://m.media-amazon.com/images/I/41hWxoEgWDL._SL500_.jpg",
       "category": "Clubs",
       "group": "Clubs",
+      "asin": "B0G2PV653H",
       "price": "$237.15",
-      "asin": "B0G2PV653H"
+      "imageURL": "https://m.media-amazon.com/images/I/41hWxoEgWDL._SL500_.jpg"
+    },
+    {
+      "title": "Odyssey Square 2 Square Seven Putter, RH, 34 in",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DHSXL1N3?tag=scratchpadgolf-app-20",
+      "category": "Clubs",
+      "group": "Clubs",
+      "asin": "B0DHSXL1N3",
+      "price": "$279.49",
+      "imageURL": "https://m.media-amazon.com/images/I/31ZBgPr1BfL._SL500_.jpg"
+    },
+    {
+      "title": "Callaway Strata 12-Piece Set, Right Hand",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B07H2HQJR5?tag=scratchpadgolf-app-20",
+      "category": "Clubs",
+      "group": "Clubs",
+      "asin": "B07H2HQJR5",
+      "price": "$399.99",
+      "imageURL": "https://m.media-amazon.com/images/I/41QprRCYHFL._SL500_.jpg"
+    },
+    {
+      "title": "Adams New Idea 11-Piece Set, Right Hand",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FJHXGPJD?tag=scratchpadgolf-app-20",
+      "category": "Clubs",
+      "group": "Clubs",
+      "asin": "B0FJHXGPJD",
+      "price": "$599.99",
+      "imageURL": "https://m.media-amazon.com/images/I/31QfxWRCo0L._SL500_.jpg"
+    },
+    {
+      "title": "TaylorMade Qi4D Driver",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=TaylorMade+Qi4D+driver&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs",
+      "group": "Clubs"
+    },
+    {
+      "title": "PING G440 K Driver",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=PING+G440+K+driver&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs",
+      "group": "Clubs"
+    },
+    {
+      "title": "TaylorMade P790 Irons",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=TaylorMade+P790+irons&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs",
+      "group": "Clubs"
+    },
+    {
+      "title": "PING G740 Irons",
+      "store": "eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=PING+G740+irons&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+      "category": "Clubs",
+      "group": "Clubs"
     },
     {
       "title": "Used drivers",
