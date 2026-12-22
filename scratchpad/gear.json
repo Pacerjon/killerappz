@@ -1,15 +1,12 @@
 {
-  "updated": "2026-12-21",
-  "pricesAsOf": "2026-12-21T05:44:15-05:00",
+  "updated": "2026-12-22",
+  "pricesAsOf": "2026-12-22T05:42:20-05:00",
   "deal": {
-    "title": "Shot Scope PRO ZR Laser Rangefinder with Adaptive Slope",
-    "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0CVQR3CXV?tag=scratchpadgolf-app-20",
-    "imageURL": "https://m.media-amazon.com/images/I/31yfH5XLJaL._SL500_.jpg",
-    "category": "Accessories",
-    "group": "Rangefinders",
-    "price": "$199.99",
-    "asin": "B0CVQR3CXV"
+    "title": "Orange Whip Swing Trainer, used and new on eBay",
+    "store": "eBay",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Orange+Whip+swing+trainer&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "category": "Training aids",
+    "group": "Training aids"
   },
   "article": {
     "title": "Dial in your pitch distances",
@@ -65,7 +62,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/41MWAzGdqyL._SL500_.jpg",
       "category": "Accessories",
       "group": "Launch monitors",
-      "price": "$399.99",
+      "price": "$549.98",
       "asin": "B0HHP8RVJJ"
     },
     {
@@ -85,7 +82,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/317s7OQJluL._SL500_.jpg",
       "category": "Training aids",
       "group": "Training aids",
-      "price": "$33.36",
+      "price": "$32.28",
       "asin": "B07YMJ7ZPM"
     },
     {
@@ -196,7 +193,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/410tMGUtBzL._SL500_.jpg",
       "category": "Accessories",
       "group": "Towels",
-      "price": "$8.97",
+      "price": "$11.99",
       "asin": "B07KB75KY8"
     },
     {
@@ -268,7 +265,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/41fC8YdpkQL._SL500_.jpg",
       "category": "Accessories",
       "group": "Holders",
-      "price": "$11.99",
+      "price": "$9.99",
       "asin": "B081RG9FMB"
     }
   ],
