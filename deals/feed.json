@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-21T12:16:49.627724+00:00",
+ "generated": "2026-12-22T12:17:28.098743+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B003KYSLNQ-2026-12-22",
+   "store": "amazon",
+   "asin": "B003KYSLNQ",
+   "ebay_item_id": null,
+   "board": "kitchen",
+   "category": "KITCHEN",
+   "title": "31% Off Cuisinart Programmable Electric Kettle CPK-17P1 - $89.95",
+   "summary": "Cuisinart's 1.7-liter stainless kettle has 6 temperature presets for tea or French press, a 30-minute keep warm and auto shutoff. Now $89.95, down from a $129.95 list price (31% off).",
+   "price": 89.95,
+   "list_price": 129.95,
+   "pct_off": 31.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/31q2e55asTL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B003KYSLNQ?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B003KYSLNQ.html?src=app",
+   "price_checked": "2026-12-22T07:15:15-05:00",
+   "posted": "2026-12-22T12:17:28.028060+00:00",
+   "app_category": null
+  },
   {
    "id": "B0FQFB8FMG-2026-12-21",
    "store": "amazon",
@@ -470,27 +491,6 @@
    "page": "https://killerappz.dev/deals/B0DRW8231P.html?src=app",
    "price_checked": "2026-12-09T07:15:00-05:00",
    "posted": "2026-12-09T12:17:42.028406+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B09M64CDDH-2026-12-08",
-   "store": "amazon",
-   "asin": "B09M64CDDH",
-   "ebay_item_id": null,
-   "board": "gifts",
-   "category": "APPAREL",
-   "title": "41% Off TACVASEN Men's Winter Parka Coat - $52.99",
-   "summary": "Windproof, snow-resistant men's winter parka with plush fleece lining, detachable hood and multiple pockets. $52.99 vs $89.98 list, 41% off.",
-   "price": 52.99,
-   "list_price": 89.98,
-   "pct_off": 41.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41b1oVj7E3L._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B09M64CDDH?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B09M64CDDH.html?src=app",
-   "price_checked": "2026-12-08T07:15:08-05:00",
-   "posted": "2026-12-08T12:16:53.082218+00:00",
    "app_category": null
   }
  ]

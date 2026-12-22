@@ -1380,5 +1380,23 @@
   "price_checked": "2026-12-21T07:15:01-05:00",
   "date": "2026-12-21T12:16:49.540692+00:00",
   "pubDate": "Mon, 21 Dec 2026 12:16:49 +0000"
+ },
+ {
+  "board": "kitchen",
+  "asin": "B003KYSLNQ",
+  "title": "31% Off Cuisinart Programmable Electric Kettle CPK-17P1 - $89.95",
+  "description": "Cuisinart's 1.7-liter stainless kettle has 6 temperature presets for tea or French press, a 30-minute keep warm and auto shutoff. Now $89.95, down from a $129.95 list price (31% off). #AmazonDeals #CommissionsEarned",
+  "link": "https://www.amazon.com/dp/B003KYSLNQ?tag=listworthy-20",
+  "image": "https://m.media-amazon.com/images/I/31q2e55asTL._SL500_.jpg",
+  "social": "\u26a1[KITCHEN] 31% off - Cuisinart 1.7L Programmable Electric Kettle CPK-17P1\n$89.95 (List $129.95)\nhttps://www.amazon.com/dp/B003KYSLNQ?tag=listworthy-social-20\n#AmazonDeals #CommissionsEarned",
+  "social_link": "https://www.amazon.com/dp/B003KYSLNQ?tag=listworthy-social-20",
+  "price": 89.95,
+  "list_price": 129.95,
+  "pct_off": 31.0,
+  "category": "KITCHEN",
+  "coupon": false,
+  "price_checked": "2026-12-22T07:15:15-05:00",
+  "date": "2026-12-22T12:17:28.028060+00:00",
+  "pubDate": "Tue, 22 Dec 2026 12:17:28 +0000"
  }
 ]
