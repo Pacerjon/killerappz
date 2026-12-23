@@ -1,12 +1,15 @@
 {
-  "updated": "2026-12-22",
-  "pricesAsOf": "2026-12-22T11:18:39-05:00",
+  "updated": "2026-12-23",
+  "pricesAsOf": "2026-12-23T09:23:26-05:00",
   "deal": {
-    "title": "Orange Whip Swing Trainer, used and new on eBay",
-    "store": "eBay",
-    "url": "https://www.ebay.com/sch/i.html?_nkw=Orange+Whip+swing+trainer&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-    "category": "Training aids",
-    "group": "Training aids"
+    "title": "Callaway Supersoft Golf Balls, Green",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0DHT83346?tag=scratchpadgolf-app-20",
+    "category": "Accessories",
+    "group": "Balls",
+    "asin": "B0DHT83346",
+    "price": "$19.59",
+    "imageURL": "https://m.media-amazon.com/images/I/31ktFE2I+tL._SL500_.jpg"
   },
   "article": {
     "title": "Dial in your pitch distances",
@@ -142,7 +145,7 @@
       "category": "Accessories",
       "group": "Launch monitors",
       "asin": "B0DK24YKBD",
-      "price": "$498.68",
+      "price": "$499.99",
       "imageURL": "https://m.media-amazon.com/images/I/51Fa95YovBL._SL500_.jpg"
     },
     {
@@ -199,7 +202,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31gUNCeJ0cL._SL500_.jpg",
       "category": "Training aids",
       "group": "Training aids",
-      "price": "$101.21",
+      "price": "$134.95",
       "asin": "B0HDFPR4CG"
     },
     {
@@ -377,7 +380,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31irR74LabL._SL500_.jpg",
       "category": "Apparel",
       "group": "Shoes",
-      "price": "$98.53",
+      "price": "$109.95",
       "asin": "B0CK3FNDDB"
     },
     {
