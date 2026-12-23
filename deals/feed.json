@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-22T12:17:28.098743+00:00",
+ "generated": "2026-12-23T12:19:12.839902+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B097BKS6Z9-2026-12-23",
+   "store": "amazon",
+   "asin": "B097BKS6Z9",
+   "ebay_item_id": null,
+   "board": "home",
+   "category": "FITNESS",
+   "title": "30% Off UREVO Smart Walking Pad Under Desk Treadmill - $132.99",
+   "summary": "A slim under-desk walking pad with a 2.5 HP motor, speeds up to 4 MPH, remote and app control, and wheels so it slides under a couch when you're done. An easy way to keep walking indoors this winter. Now $132.99, down from the $189.99 list price, sold by Amazon.",
+   "price": 132.99,
+   "list_price": 189.99,
+   "pct_off": 30.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41nEsL5cWyL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B097BKS6Z9?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B097BKS6Z9.html?src=app",
+   "price_checked": "2026-12-23T07:16:49-05:00",
+   "posted": "2026-12-23T12:19:12.803745+00:00",
+   "app_category": null
+  },
   {
    "id": "B003KYSLNQ-2026-12-22",
    "store": "amazon",
@@ -449,48 +470,6 @@
    "page": "https://killerappz.dev/deals/B0CM6VDKSQ.html?src=app",
    "price_checked": "2026-12-10T07:15:00-05:00",
    "posted": "2026-12-10T12:16:56.320400+00:00",
-   "app_category": null
-  },
-  {
-   "id": "ebay-133880442722-2026-12-09",
-   "store": "ebay",
-   "asin": null,
-   "ebay_item_id": "133880442722",
-   "board": "tech",
-   "category": "TECH",
-   "title": "80% Off Netgear Orbi RBK853 AX6000 Mesh WiFi 3-Pack (Certified Refurbished) - $237",
-   "summary": "Netgear Orbi RBK853 AX6000 tri-band mesh WiFi system, router plus 2 satellites, Certified Refurbished with a 2-year warranty and free shipping. $236.99 vs $1,199.99 previous price on eBay. Sold by Top Rated Plus seller Verdi Commerce.",
-   "price": 236.99,
-   "list_price": 1199.99,
-   "pct_off": 80.0,
-   "coupon": false,
-   "condition": "Certified Refurbished",
-   "image": "https://i.ebayimg.com/images/g/LugAAeSwvH1q~JHi/s-l1600.jpg",
-   "url": "https://www.ebay.com/itm/133880442722?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=app&toolid=10001&mkevt=1",
-   "page": "https://killerappz.dev/deals/ebay-133880442722.html?src=app",
-   "price_checked": "2026-12-09T07:16:00-05:00",
-   "posted": "2026-12-09T12:17:49.884720+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0DRW8231P-2026-12-09",
-   "store": "amazon",
-   "asin": "B0DRW8231P",
-   "ebay_item_id": null,
-   "board": "gifts",
-   "category": "TOYS",
-   "title": "20% Off LEGO Minecraft The Creeper 21276 Building Set - $31.95",
-   "summary": "LEGO Minecraft The Creeper 21276: a 665-piece poseable Creeper with a detachable head that hides a first-version Creeper minifigure and TNT element. Ages 10+, a solid holiday gift. $31.95 vs $39.99 list, 20% off.",
-   "price": 31.95,
-   "list_price": 39.99,
-   "pct_off": 20.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/51p408kKBpL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0DRW8231P?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0DRW8231P.html?src=app",
-   "price_checked": "2026-12-09T07:15:00-05:00",
-   "posted": "2026-12-09T12:17:42.028406+00:00",
    "app_category": null
   }
  ]
