@@ -1416,5 +1416,25 @@
   "price_checked": "2026-12-23T07:16:49-05:00",
   "date": "2026-12-23T12:19:12.803745+00:00",
   "pubDate": "Wed, 23 Dec 2026 12:19:12 +0000"
+ },
+ {
+  "board": "tech",
+  "asin": "ebay-158069778974",
+  "store": "ebay",
+  "title": "43% Off Bose SoundLink Flex Speaker 2nd Gen (Certified Refurbished) - $74",
+  "description": "Bose's SoundLink Flex (2nd Gen) is a rugged, IP67 waterproof Bluetooth speaker with up to 12 hours of play. This one is certified refurbished, sold by Bose's official eBay store with a two-year warranty. Now $74, down from $129 on eBay. #eBayDeals #CommissionsEarned",
+  "link": "https://www.ebay.com/itm/158069778974?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=site&toolid=10001&mkevt=1",
+  "image": "https://i.ebayimg.com/images/g/i1IAAOSwzGNiar0-/s-l1600.jpg",
+  "social": "\u26a1[AUDIO] 43% off - Bose SoundLink Flex Portable Speaker (2nd Gen) (eBay)\n$74.00 (Was $129.00) - Certified Refurbished\nhttps://killerappz.dev/deals/ebay-158069778974.html?src=social\n#eBayDeals #CommissionsEarned",
+  "social_link": "https://killerappz.dev/deals/ebay-158069778974.html?src=social",
+  "price": 74.0,
+  "list_price": 129.0,
+  "pct_off": 43.0,
+  "category": "AUDIO",
+  "coupon": false,
+  "condition": "Certified Refurbished",
+  "price_checked": "2026-12-23T07:19:50-05:00",
+  "date": "2026-12-23T12:20:26.728452+00:00",
+  "pubDate": "Wed, 23 Dec 2026 12:20:26 +0000"
  }
 ]
