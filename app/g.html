@@ -57,6 +57,7 @@
   .get:disabled, .undo:disabled { opacity:.5; cursor:default; }
   .who { font-weight:700; font-size:15px; }
   .link { background:none; border:0; color:var(--cream); font:inherit; font-size:13px; text-decoration:underline; padding:8px 4px; cursor:pointer; }
+  .cancel { display:block; width:100%; min-height:44px; margin:8px 0 -10px; font-size:16px; }
 </style>
 </head>
 <body>
@@ -85,6 +86,7 @@
     <input id="ini" maxlength="3" autocomplete="off" autocapitalize="characters" inputmode="text" placeholder="ABC" aria-label="Your initials, up to 3 letters">
     <button class="btn primary" id="iniGo">Save</button>
     <button class="btn ghost" id="iniSkip">Skip</button>
+    <button class="link cancel" id="iniCancel">Cancel</button>
   </div>
 </div>
 
@@ -199,13 +201,23 @@
     store('lw.initials', initials); mineIni = initials;
     ids.reduce(function (p, id) { return p.then(function () { return send('claim', id); }); }, Promise.resolve()).then(whoami);
   }
+  // Closes the box and leaves everything as it was.
+  function cancelSheet() {
+    var at = pending && pending[0]; pending = null;
+    $('sheet').classList.remove('on');
+    var b = at && $('gifts').querySelector('[data-id="' + at + '"]');
+    if (b) b.focus({ preventScroll: true });
+  }
   var mineIni = store('lw.initials') || '';
   $('ini').addEventListener('input', function () { this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3); });
   $('iniGo').addEventListener('click', function () { closeSheet($('ini').value); });
   $('iniSkip').addEventListener('click', function () { closeSheet(store('lw.initials') || ''); });
   $('sheet').addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && e.target.id === 'ini') closeSheet($('ini').value);
-    if (e.key === 'Escape') { asked = false; pending = null; $('sheet').classList.remove('on'); }
+  });
+  $('iniCancel').addEventListener('click', cancelSheet);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && $('sheet').classList.contains('on')) cancelSheet();
   });
 
   function send(action, id) {
