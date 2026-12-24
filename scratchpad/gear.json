@@ -1,15 +1,12 @@
 {
-  "updated": "2026-12-23",
-  "pricesAsOf": "2026-12-23T09:23:26-05:00",
+  "updated": "2026-12-24",
+  "pricesAsOf": "2026-12-24T05:42:10-05:00",
   "deal": {
-    "title": "Callaway Supersoft Golf Balls, Green",
-    "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0DHT83346?tag=scratchpadgolf-app-20",
-    "category": "Accessories",
-    "group": "Balls",
-    "asin": "B0DHT83346",
-    "price": "$19.59",
-    "imageURL": "https://m.media-amazon.com/images/I/31ktFE2I+tL._SL500_.jpg"
+    "title": "TaylorMade Stealth 2 Driver, used and new on eBay",
+    "store": "eBay",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=TaylorMade+Stealth+2+driver&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "category": "Clubs",
+    "group": "Clubs"
   },
   "article": {
     "title": "Dial in your pitch distances",
@@ -290,7 +287,7 @@
       "category": "Clubs",
       "group": "Clubs",
       "asin": "B0FJHXGPJD",
-      "price": "$599.99",
+      "price": "$749.99",
       "imageURL": "https://m.media-amazon.com/images/I/31QfxWRCo0L._SL500_.jpg"
     },
     {
@@ -370,7 +367,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/41SRiWyuEQL._SL500_.jpg",
       "category": "Accessories",
       "group": "Bags",
-      "price": "$159.99",
+      "price": "$179.99",
       "asin": "B0BTR4N43Q"
     },
     {
@@ -420,7 +417,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/410tMGUtBzL._SL500_.jpg",
       "category": "Accessories",
       "group": "Towels",
-      "price": "$11.99",
+      "price": "$8.97",
       "asin": "B07KB75KY8"
     },
     {
