@@ -1,12 +1,15 @@
 {
-  "updated": "2026-12-24",
-  "pricesAsOf": "2026-12-24T05:42:10-05:00",
+  "updated": "2026-12-25",
+  "pricesAsOf": "2026-12-25T05:42:52-05:00",
   "deal": {
-    "title": "TaylorMade Stealth 2 Driver, used and new on eBay",
-    "store": "eBay",
-    "url": "https://www.ebay.com/sch/i.html?_nkw=TaylorMade+Stealth+2+driver&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-    "category": "Clubs",
-    "group": "Clubs"
+    "title": "FootJoy FJ Quantum Golf Shoes, Men's",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0GFD7MBTP?tag=scratchpadgolf-app-20",
+    "category": "Apparel",
+    "group": "Shoes",
+    "asin": "B0GFD7MBTP",
+    "price": "$140.96",
+    "imageURL": "https://m.media-amazon.com/images/I/41fBr449NZL._SL500_.jpg"
   },
   "article": {
     "title": "Dial in your pitch distances",
@@ -199,7 +202,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/31gUNCeJ0cL._SL500_.jpg",
       "category": "Training aids",
       "group": "Training aids",
-      "price": "$134.95",
+      "price": "$101.45",
       "asin": "B0HDFPR4CG"
     },
     {
@@ -479,7 +482,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/41ZUeG6Gi5L._SL500_.jpg",
       "category": "Accessories",
       "group": "Holders",
-      "price": "$11.30",
+      "price": "$12.99",
       "asin": "B08X7JND9P"
     },
     {
