@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-24T12:17:43.177558+00:00",
+ "generated": "2026-12-25T12:17:31.043153+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0FMYYGFQF-2026-12-25",
+   "store": "amazon",
+   "asin": "B0FMYYGFQF",
+   "ebay_item_id": null,
+   "board": "gifts",
+   "category": "TOYS",
+   "title": "44% Off LEGO FIFA World Cup Official Trophy 43020 - $112.99",
+   "summary": "LEGO's 2,842-piece FIFA World Cup trophy replica opens up to a hidden 2026 World Cup minifigure, and it's a top-300 toy on Amazon. A good pick for a soccer fan or an adult LEGO builder. Now $112.99, down from the $199.99 list price, sold by Amazon. Limited time deal.",
+   "price": 112.99,
+   "list_price": 199.99,
+   "pct_off": 44.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41VR7Iq7dDL._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0FMYYGFQF?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0FMYYGFQF.html?src=app",
+   "price_checked": "2026-12-25T07:15:14-05:00",
+   "posted": "2026-12-25T12:17:30.999857+00:00",
+   "app_category": null
+  },
   {
    "id": "B0BZR6YBHK-2026-12-24",
    "store": "amazon",
@@ -470,27 +491,6 @@
    "page": "https://killerappz.dev/deals/B01M0A3BKH.html?src=app",
    "price_checked": "2026-12-12T07:14:55-05:00",
    "posted": "2026-12-12T12:16:26.529248+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B00939I7EK-2026-12-11",
-   "store": "amazon",
-   "asin": "B00939I7EK",
-   "ebay_item_id": null,
-   "board": "kitchen",
-   "category": "KITCHEN",
-   "title": "45% Off Ninja Kitchen System Pro BL770 Blender - $119.99",
-   "summary": "Ninja Kitchen System Pro BL770: 1500W blender and food processor with a 72 oz pitcher, 8-cup processing bowl and two 16 oz to-go cups. $119.99 vs $219.99 list, 45% off.",
-   "price": 119.99,
-   "list_price": 219.99,
-   "pct_off": 45.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/41+T+Alqn6L._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B00939I7EK?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B00939I7EK.html?src=app",
-   "price_checked": "2026-12-11T07:14:58-05:00",
-   "posted": "2026-12-11T12:15:37.815503+00:00",
    "app_category": null
   }
  ]
