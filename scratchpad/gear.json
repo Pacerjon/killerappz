@@ -1,15 +1,12 @@
 {
-  "updated": "2026-12-25",
-  "pricesAsOf": "2026-12-25T05:42:52-05:00",
+  "updated": "2026-12-26",
+  "pricesAsOf": "2026-12-26T05:42:55-05:00",
   "deal": {
-    "title": "FootJoy FJ Quantum Golf Shoes, Men's",
-    "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0GFD7MBTP?tag=scratchpadgolf-app-20",
-    "category": "Apparel",
-    "group": "Shoes",
-    "asin": "B0GFD7MBTP",
-    "price": "$140.96",
-    "imageURL": "https://m.media-amazon.com/images/I/41fBr449NZL._SL500_.jpg"
+    "title": "Garmin Approach S62 GPS Watch, used and new on eBay",
+    "store": "eBay",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Garmin+Approach+S62&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "category": "Accessories",
+    "group": "Launch monitors"
   },
   "article": {
     "title": "Dial in your pitch distances",
@@ -35,7 +32,7 @@
       "category": "Accessories",
       "group": "Balls",
       "asin": "B0DHT5XZR1",
-      "price": "$19.59",
+      "price": "$24.99",
       "imageURL": "https://m.media-amazon.com/images/I/41-OuaFwwIL._SL500_.jpg"
     },
     {
@@ -192,7 +189,7 @@
       "imageURL": "https://m.media-amazon.com/images/I/317s7OQJluL._SL500_.jpg",
       "category": "Training aids",
       "group": "Training aids",
-      "price": "$32.28",
+      "price": "$33.68",
       "asin": "B07YMJ7ZPM"
     },
     {
