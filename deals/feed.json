@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-26T12:17:37.540109+00:00",
+ "generated": "2026-12-27T12:17:18.110281+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0C1KPXPM9-2026-12-27",
+   "store": "amazon",
+   "asin": "B0C1KPXPM9",
+   "ebay_item_id": null,
+   "board": "tech",
+   "category": "TECH",
+   "title": "42% Off Samsung 34-inch ViewFinity Ultrawide Monitor - $189.99",
+   "summary": "Samsung's 34-inch ViewFinity S50GC is an ultrawide 3440x1440 monitor with a 100Hz refresh rate, HDR10 and FreeSync, good for multitasking or gaming. Now $189.99, down from the $329.99 list price, sold by Amazon.com.",
+   "price": 189.99,
+   "list_price": 329.99,
+   "pct_off": 42.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41tfLoOug7L._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0C1KPXPM9?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0C1KPXPM9.html?src=app",
+   "price_checked": "2026-12-27T07:15:01-05:00",
+   "posted": "2026-12-27T12:17:18.051342+00:00",
+   "app_category": null
+  },
   {
    "id": "B09GDQZLD1-2026-12-26",
    "store": "amazon",
@@ -470,27 +491,6 @@
    "page": "https://killerappz.dev/deals/B08CXGYW1Q.html?src=app",
    "price_checked": "2026-12-14T07:15:00-05:00",
    "posted": "2026-12-14T12:16:52.151670+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B088KRPCQJ-2026-12-13",
-   "store": "amazon",
-   "asin": "B088KRPCQJ",
-   "ebay_item_id": null,
-   "board": "tech",
-   "category": "AUDIO",
-   "title": "36% Off Bose TV Speaker Bluetooth Soundbar - $179",
-   "summary": "Bose TV Speaker, a compact all-in-one soundbar with Bluetooth and HDMI-ARC, built to make TV dialogue clearer. Remote and optical cable included. $179 vs $279 list, 36% off.",
-   "price": 179.0,
-   "list_price": 279.0,
-   "pct_off": 36.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/21fIMvG+eQL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B088KRPCQJ?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B088KRPCQJ.html?src=app",
-   "price_checked": "2026-12-13T07:14:50-05:00",
-   "posted": "2026-12-13T12:15:26.939699+00:00",
    "app_category": null
   }
  ]
