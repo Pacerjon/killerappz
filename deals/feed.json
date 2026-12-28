@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-28T11:37:56.473739+00:00",
+ "generated": "2026-12-28T12:16:53.383325+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B0DDZ8P7FV-2026-12-28",
+   "store": "amazon",
+   "asin": "B0DDZ8P7FV",
+   "ebay_item_id": null,
+   "board": "gifts",
+   "category": "BEAUTY",
+   "title": "31% Off Shark SpeedStyle Pro Ionic Hair Dryer HD731 - $159",
+   "summary": "Shark's SpeedStyle Pro is a high-velocity ionic hair dryer with a Turbo Concentrator and QuickSmooth Brush for fast, sleek styling. Now $159, down from the $229.99 list price, sold by Amazon.com.",
+   "price": 159.0,
+   "list_price": 229.99,
+   "pct_off": 31.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/51LP6S9RJ9L._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B0DDZ8P7FV?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B0DDZ8P7FV.html?src=app",
+   "price_checked": "2026-12-28T07:14:52-05:00",
+   "posted": "2026-12-28T12:16:53.325512+00:00",
+   "app_category": null
+  },
   {
    "id": "B09R28ZYF7-2026-12-28",
    "store": "amazon",
@@ -470,27 +491,6 @@
    "page": "https://killerappz.dev/deals/B0CNKXHGZT.html?src=app",
    "price_checked": "2026-12-15T07:15:00-05:00",
    "posted": "2026-12-15T12:15:58.036836+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B08CXGYW1Q-2026-12-14",
-   "store": "amazon",
-   "asin": "B08CXGYW1Q",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "PETS",
-   "title": "40% Off Bedsure Calming Donut Dog Bed (Medium) - $29.96",
-   "summary": "Bedsure's calming donut dog bed with a raised rim, anti-slip bottom and faux fur, sized for pets up to 45 lbs. $29.96 vs $49.99 list, 40% off, an Oprah Daily Sleep Award pick.",
-   "price": 29.96,
-   "list_price": 49.99,
-   "pct_off": 40.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/51akuZwRekL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B08CXGYW1Q?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B08CXGYW1Q.html?src=app",
-   "price_checked": "2026-12-14T07:15:00-05:00",
-   "posted": "2026-12-14T12:16:52.151670+00:00",
    "app_category": null
   }
  ]
