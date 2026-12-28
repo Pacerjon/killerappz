@@ -1,17 +1,20 @@
 {
-  "updated": "2026-12-27",
-  "pricesAsOf": "2026-12-27T05:42:26-05:00",
+  "updated": "2026-12-28",
+  "pricesAsOf": "2026-12-28T05:42:54-05:00",
   "deal": {
-    "title": "PING Hoofer Stand Bag, used and new on eBay",
-    "store": "eBay",
-    "url": "https://www.ebay.com/sch/i.html?_nkw=PING+Hoofer+stand+bag&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "title": "Callaway 300 Pro Slope Laser Rangefinder",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B01KP195PY?tag=scratchpadgolf-app-20",
     "category": "Accessories",
-    "group": "Bags"
+    "group": "Rangefinders",
+    "asin": "B01KP195PY",
+    "price": "$169.99",
+    "imageURL": "https://m.media-amazon.com/images/I/41KUI4Uu1tL._SL500_.jpg"
   },
   "article": {
-    "title": "Dial in your pitch distances",
-    "summary": "Three backswing lengths with each wedge turn one number into nine you can trust.",
-    "url": "https://killerappz.dev/scratchpad/tips/pitch-distances-by-backswing",
+    "title": "Find your 3 to 1 tempo",
+    "summary": "A simple count that smooths out a rushed swing, plus a 30-ball drill to make it stick.",
+    "url": "https://killerappz.dev/scratchpad/tips/three-to-one-tempo",
     "minutes": 3
   },
   "picks": [
@@ -96,16 +99,6 @@
       "imageURL": "https://m.media-amazon.com/images/I/41LkKkZPUHL._SL500_.jpg"
     },
     {
-      "title": "Callaway 300 Pro Slope Laser Rangefinder",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B01KP195PY?tag=scratchpadgolf-app-20",
-      "category": "Accessories",
-      "group": "Rangefinders",
-      "asin": "B01KP195PY",
-      "price": "$169.99",
-      "imageURL": "https://m.media-amazon.com/images/I/41KUI4Uu1tL._SL500_.jpg"
-    },
-    {
       "title": "Nikon CoolShot Pro III Stabilized Rangefinder",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0DVD5M9LY?tag=scratchpadgolf-app-20",
@@ -114,6 +107,16 @@
       "asin": "B0DVD5M9LY",
       "price": "$379.99",
       "imageURL": "https://m.media-amazon.com/images/I/417S3p9M9tL._SL500_.jpg"
+    },
+    {
+      "title": "Blue Tees Captain Pro Rangefinder with Slope and GPS",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0GRYZN8T3?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Rangefinders",
+      "asin": "B0GRYZN8T3",
+      "price": "$249.98",
+      "imageURL": "https://m.media-amazon.com/images/I/31xwFbExSvL._SL500_.jpg"
     },
     {
       "title": "Rapsodo MLM2PRO Launch Monitor with 3 RPT Balls",
@@ -142,7 +145,7 @@
       "category": "Accessories",
       "group": "Launch monitors",
       "asin": "B0DK24YKBD",
-      "price": "$499.99",
+      "price": "$599.99",
       "imageURL": "https://m.media-amazon.com/images/I/51Fa95YovBL._SL500_.jpg"
     },
     {
@@ -183,16 +186,6 @@
       "group": "Launch monitors"
     },
     {
-      "title": "Odyssey Putting Mirror Training Aid, 12 Inch",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B07YMJ7ZPM?tag=scratchpadgolf-app-20",
-      "category": "Training aids",
-      "group": "Training aids",
-      "asin": "B07YMJ7ZPM",
-      "price": "$33.68",
-      "imageURL": "https://m.media-amazon.com/images/I/317s7OQJluL._SL500_.jpg"
-    },
-    {
       "title": "Tour Aim 3.0 Aim and Alignment Training Aid",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0HDFPR4CG?tag=scratchpadgolf-app-20",
@@ -201,6 +194,16 @@
       "asin": "B0HDFPR4CG",
       "price": "$101.45",
       "imageURL": "https://m.media-amazon.com/images/I/31gUNCeJ0cL._SL500_.jpg"
+    },
+    {
+      "title": "PUTT-A-BOUT Par Three Putting Green, 9 x 3 Feet",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B001B6CH0S?tag=scratchpadgolf-app-20",
+      "category": "Training aids",
+      "group": "Training aids",
+      "asin": "B001B6CH0S",
+      "price": "$37.45",
+      "imageURL": "https://m.media-amazon.com/images/I/41CW-HplPwL._SL500_.jpg"
     },
     {
       "title": "TaylorMade Qi4D Driver",
@@ -371,14 +374,14 @@
       "imageURL": "https://m.media-amazon.com/images/I/41SRiWyuEQL._SL500_.jpg"
     },
     {
-      "title": "Callaway Solana TRX V3 Golf Shoes",
+      "title": "Findway 14-Way Golf Stand Bag",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0CK3FNDDB?tag=scratchpadgolf-app-20",
-      "category": "Apparel",
-      "group": "Shoes",
-      "asin": "B0CK3FNDDB",
-      "price": "$109.95",
-      "imageURL": "https://m.media-amazon.com/images/I/31irR74LabL._SL500_.jpg"
+      "url": "https://www.amazon.com/dp/B0DRJSQ9RD?tag=scratchpadgolf-app-20",
+      "category": "Accessories",
+      "group": "Bags",
+      "asin": "B0DRJSQ9RD",
+      "price": "$113.96",
+      "imageURL": "https://m.media-amazon.com/images/I/41g-vb+kcAL._SL500_.jpg"
     },
     {
       "title": "adidas Tour360 24 Golf Shoes",
@@ -391,14 +394,14 @@
       "imageURL": "https://m.media-amazon.com/images/I/31zuvSs1U7L._SL500_.jpg"
     },
     {
-      "title": "Under Armour Blitzing Stretch Fit Cap",
+      "title": "PUMA Fusion Grip 6 Golf Shoes, Men's",
       "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B09WCTB8ZX?tag=scratchpadgolf-app-20",
+      "url": "https://www.amazon.com/dp/B0D92Y732M?tag=scratchpadgolf-app-20",
       "category": "Apparel",
-      "group": "Hats",
-      "asin": "B09WCTB8ZX",
-      "price": "$17.65",
-      "imageURL": "https://m.media-amazon.com/images/I/31Zo2oftXFL._SL500_.jpg"
+      "group": "Shoes",
+      "asin": "B0D92Y732M",
+      "price": "$62.99",
+      "imageURL": "https://m.media-amazon.com/images/I/31PETOc75xL._SL500_.jpg"
     },
     {
       "title": "Nike Dri-FIT Club Structured Swoosh Cap",
@@ -409,6 +412,16 @@
       "asin": "B0DYLFNLYC",
       "price": "$28.00",
       "imageURL": "https://m.media-amazon.com/images/I/31+e0nlUz-L._SL500_.jpg"
+    },
+    {
+      "title": "Vice Golf Crew Cap, White",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B08Z1TWG8M?tag=scratchpadgolf-app-20",
+      "category": "Apparel",
+      "group": "Hats",
+      "asin": "B08Z1TWG8M",
+      "price": "$17.99",
+      "imageURL": "https://m.media-amazon.com/images/I/31wnm-kxPFL._SL500_.jpg"
     },
     {
       "title": "SHANKITGOLF Funny Golf Towel with Clip",
@@ -489,7 +502,7 @@
       "category": "Accessories",
       "group": "Holders",
       "asin": "B081RG9FMB",
-      "price": "$9.99",
+      "price": "$9.49",
       "imageURL": "https://m.media-amazon.com/images/I/41fC8YdpkQL._SL500_.jpg"
     }
   ],
