@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-28T12:16:53.383325+00:00",
+ "generated": "2026-12-29T12:17:01.667836+00:00",
  "boards": {
   "kitchen": "Kitchen Deals",
   "home": "Home Deals",
@@ -10,6 +10,27 @@
   "media": "Entertainment Deals"
  },
  "deals": [
+  {
+   "id": "B000II09IM-2026-12-29",
+   "store": "amazon",
+   "asin": "B000II09IM",
+   "ebay_item_id": null,
+   "board": "home",
+   "category": "OFFICE",
+   "title": "33% Off DYMO LetraTag 100H+ Label Maker Bundle - $29.99",
+   "summary": "DYMO's LetraTag 100H+ is a small handheld label maker with a preview screen and several fonts and box styles, handy for New Year organizing at home or the office. This bundle includes 2 tapes. Now $29.99, down from the $44.99 list price, sold by Amazon.com.",
+   "price": 29.99,
+   "list_price": 44.99,
+   "pct_off": 33.0,
+   "coupon": false,
+   "condition": null,
+   "image": "https://m.media-amazon.com/images/I/41F0WxS5q4S._SL500_.jpg",
+   "url": "https://www.amazon.com/dp/B000II09IM?tag=listworthy-app-20",
+   "page": "https://killerappz.dev/deals/B000II09IM.html?src=app",
+   "price_checked": "2026-12-29T07:15:01-05:00",
+   "posted": "2026-12-29T12:17:01.613470+00:00",
+   "app_category": null
+  },
   {
    "id": "B0DDZ8P7FV-2026-12-28",
    "store": "amazon",
@@ -470,27 +491,6 @@
    "page": "https://killerappz.dev/deals/B072YVWBXH.html?src=app",
    "price_checked": "2026-12-16T07:15:00-05:00",
    "posted": "2026-12-16T12:15:59.859730+00:00",
-   "app_category": null
-  },
-  {
-   "id": "B0CNKXHGZT-2026-12-15",
-   "store": "amazon",
-   "asin": "B0CNKXHGZT",
-   "ebay_item_id": null,
-   "board": "home",
-   "category": "TOOLS",
-   "title": "48% Off Craftsman 262-Piece Mechanic Tool Set - $129",
-   "summary": "Craftsman 262-piece mechanic tool set with a 3-drawer VERSASTACK box, SAE and metric sockets, wrenches, hex keys and a lifetime warranty. $129 vs $249 list, 48% off.",
-   "price": 129.0,
-   "list_price": 249.0,
-   "pct_off": 48.0,
-   "coupon": false,
-   "condition": null,
-   "image": "https://m.media-amazon.com/images/I/415tEbaPEsL._SL500_.jpg",
-   "url": "https://www.amazon.com/dp/B0CNKXHGZT?tag=listworthy-app-20",
-   "page": "https://killerappz.dev/deals/B0CNKXHGZT.html?src=app",
-   "price_checked": "2026-12-15T07:15:00-05:00",
-   "posted": "2026-12-15T12:15:58.036836+00:00",
    "app_category": null
   }
  ]
