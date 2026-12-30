@@ -5,6 +5,7 @@
    whole page or on a single block (like an app tile on the home page):
      .theme-listworthy  (maroon + cream)
      .theme-scratchpad  (scorecard white + clubhouse green)
+     .theme-aceinthehole  (midnight navy + brass)
    =========================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap');
@@ -87,11 +88,35 @@
   --shadow-tint:     22,58,40;
 }
 
+/* Ace in the Hole: card white, midnight navy, brass */
+.theme-aceinthehole {
+  --accent:          #14244a;
+  --accent-deep:     #0d1833;
+  --accent-soft:     #2f4b8a;
+  --on-accent:       #fffdf7;
+  --highlight:       #e2ab3f;
+  --highlight-deep:  #8a6212;
+  --bg:              #f7f8fc;
+  --bg-2:            #eef1f7;
+  --card:            #ffffff;
+  --ink:             #1c2438;
+  --ink-soft:        #4a5268;
+  --muted:           #6b7389;
+  --line:            #dce1ec;
+  --header-bg:       rgba(247,248,252,.88);
+  --footer-bg:       #14244a;
+  --footer-ink:      rgba(255,253,247,.8);
+  --footer-ink-dim:  rgba(255,253,247,.6);
+  --glow-1:          rgba(226,171,63,.10);
+  --glow-2:          rgba(47,75,138,.06);
+  --shadow-tint:     20,36,74;
+}
+
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
 
-body, .theme-listworthy, .theme-scratchpad {
+body, .theme-listworthy, .theme-scratchpad, .theme-aceinthehole {
   /* Defined here so each theme's --shadow-tint is picked up */
   --shadow:    0 1px 2px rgba(0,0,0,.05), 0 12px 30px rgba(var(--shadow-tint),.07);
   --shadow-lg: 0 2px 6px rgba(0,0,0,.07), 0 30px 60px rgba(var(--shadow-tint),.12);
@@ -487,6 +512,8 @@ h3 { font-size: 1.25rem; margin: 0 0 .35em; }
   border-radius: 50%; line-height: 1.25;
 }
 .theme-scratchpad .eyebrow { color: var(--highlight); }
+.theme-aceinthehole .eyebrow { color: var(--highlight-deep); }
+.theme-aceinthehole .card p + h3 { margin-top: 22px; }
 
 /* ---------- Scratch Pad screenshots ---------- */
 .sp-shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 18px; margin: 0 -4px; }
@@ -516,5 +543,5 @@ h3 { font-size: 1.25rem; margin: 0 0 .35em; }
 .support-head h2 { margin: 0; flex: 1; color: var(--accent); }
 .support-head .appicon { margin: 0; flex: none; }
 .support-head .btn { padding: 9px 16px; font-size: .92rem; }
-#listworthy, #scratchpad { scroll-margin-top: 80px; }
+#listworthy, #scratchpad, #aceinthehole { scroll-margin-top: 80px; }
 img.mark { display: block; width: 36px; height: 36px; border-radius: 9px; box-shadow: var(--shadow); }
