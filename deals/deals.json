@@ -1544,5 +1544,23 @@
   "price_checked": "2026-12-29T07:15:01-05:00",
   "date": "2026-12-29T12:17:01.613470+00:00",
   "pubDate": "Tue, 29 Dec 2026 12:17:01 +0000"
+ },
+ {
+  "board": "kitchen",
+  "asin": "B0017HRG7K",
+  "title": "54% Off Cuisinart 5 Qt Enameled Cast Iron Dutch Oven - $59.33",
+  "description": "Cuisinart's Chef's Classic 5-quart enameled cast iron Dutch oven is a good size for winter soups, stews, chili and bread, and it works on induction and in the oven. Now $59.33, less than half the $129.95 list price, sold by Amazon.com. #AmazonDeals #CommissionsEarned",
+  "link": "https://www.amazon.com/dp/B0017HRG7K?tag=listworthy-20",
+  "image": "https://m.media-amazon.com/images/I/41AFL6kJylL._SL500_.jpg",
+  "social": "\u26a1[KITCHEN] 54% off - Cuisinart Chef's Classic 5 Qt Enameled Cast Iron Dutch Oven CI650-25CR\n$59.33 (List $129.95)\nhttps://www.amazon.com/dp/B0017HRG7K?tag=listworthy-social-20\n#AmazonDeals #CommissionsEarned",
+  "social_link": "https://www.amazon.com/dp/B0017HRG7K?tag=listworthy-social-20",
+  "price": 59.33,
+  "list_price": 129.95,
+  "pct_off": 54.0,
+  "category": "KITCHEN",
+  "coupon": false,
+  "price_checked": "2026-12-30T07:15:26-05:00",
+  "date": "2026-12-30T12:17:27.021161+00:00",
+  "pubDate": "Wed, 30 Dec 2026 12:17:27 +0000"
  }
 ]
