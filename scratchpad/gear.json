@@ -1,15 +1,12 @@
 {
-  "updated": "2026-12-30",
-  "pricesAsOf": "2026-12-30T05:43:03-05:00",
+  "updated": "2026-12-31",
+  "pricesAsOf": "2026-12-31T05:42:37-05:00",
   "deal": {
-    "title": "Srixon Q-Star Tour Divide Golf Balls, Blue/Yellow",
-    "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0CS2H3LNH?tag=scratchpadgolf-app-20",
-    "category": "Accessories",
-    "group": "Balls",
-    "asin": "B0CS2H3LNH",
-    "price": "$27.99",
-    "imageURL": "https://m.media-amazon.com/images/I/51EyYpD02GL._SL500_.jpg"
+    "title": "Mizuno JPX923 Hot Metal Irons, used and new on eBay",
+    "store": "eBay",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Mizuno+JPX923+Hot+Metal+irons&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
+    "category": "Clubs",
+    "group": "Clubs"
   },
   "article": {
     "title": "Find your 3 to 1 tempo",
@@ -85,7 +82,7 @@
       "category": "Accessories",
       "group": "Balls",
       "asin": "B0F72FSLBW",
-      "price": "$49.99",
+      "price": "$67.06",
       "imageURL": "https://m.media-amazon.com/images/I/41Zo+6YrnPL._SL500_.jpg"
     },
     {
@@ -240,7 +237,7 @@
       "category": "Clubs",
       "group": "Clubs",
       "asin": "B0DHWJ2H1J",
-      "price": "$175.99",
+      "price": "$172.99",
       "imageURL": "https://m.media-amazon.com/images/I/31u-9IgeLjL._SL500_.jpg"
     },
     {
@@ -260,7 +257,7 @@
       "category": "Clubs",
       "group": "Clubs",
       "asin": "B0G2PV653H",
-      "price": "$237.15",
+      "price": "$279.00",
       "imageURL": "https://m.media-amazon.com/images/I/41hWxoEgWDL._SL500_.jpg"
     },
     {
@@ -400,7 +397,7 @@
       "category": "Apparel",
       "group": "Shoes",
       "asin": "B0D92Y732M",
-      "price": "$62.99",
+      "price": "$70.00",
       "imageURL": "https://m.media-amazon.com/images/I/31PETOc75xL._SL500_.jpg"
     },
     {
@@ -420,7 +417,7 @@
       "category": "Apparel",
       "group": "Hats",
       "asin": "B08Z1TWG8M",
-      "price": "$17.99",
+      "price": "$24.97",
       "imageURL": "https://m.media-amazon.com/images/I/31wnm-kxPFL._SL500_.jpg"
     },
     {
