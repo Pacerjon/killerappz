@@ -1,12 +1,15 @@
 {
-  "updated": "2026-12-31",
-  "pricesAsOf": "2026-12-31T05:42:37-05:00",
+  "updated": "2027-01-01",
+  "pricesAsOf": "2027-01-01T09:52:30-05:00",
   "deal": {
-    "title": "Mizuno JPX923 Hot Metal Irons, used and new on eBay",
-    "store": "eBay",
-    "url": "https://www.ebay.com/sch/i.html?_nkw=Mizuno+JPX923+Hot+Metal+irons&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339222266&customid=scratchpad-app&toolid=10001&mkevt=1",
-    "category": "Clubs",
-    "group": "Clubs"
+    "title": "adidas MC80 Golf Shoes",
+    "store": "Amazon",
+    "url": "https://www.amazon.com/dp/B0FDSJGVTH?tag=scratchpadgolf-app-20",
+    "category": "Apparel",
+    "group": "Shoes",
+    "asin": "B0FDSJGVTH",
+    "price": "$72.00",
+    "imageURL": "https://m.media-amazon.com/images/I/41of3mOEC3L._SL500_.jpg"
   },
   "article": {
     "title": "Find your 3 to 1 tempo",
@@ -106,16 +109,6 @@
       "imageURL": "https://m.media-amazon.com/images/I/417S3p9M9tL._SL500_.jpg"
     },
     {
-      "title": "Blue Tees Captain Pro Rangefinder with Slope and GPS",
-      "store": "Amazon",
-      "url": "https://www.amazon.com/dp/B0GRYZN8T3?tag=scratchpadgolf-app-20",
-      "category": "Accessories",
-      "group": "Rangefinders",
-      "asin": "B0GRYZN8T3",
-      "price": "$249.98",
-      "imageURL": "https://m.media-amazon.com/images/I/31xwFbExSvL._SL500_.jpg"
-    },
-    {
       "title": "Rapsodo MLM2PRO Launch Monitor with 3 RPT Balls",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0HHP8RVJJ?tag=scratchpadgolf-app-20",
@@ -142,7 +135,7 @@
       "category": "Accessories",
       "group": "Launch monitors",
       "asin": "B0DK24YKBD",
-      "price": "$499.99",
+      "price": "$599.99",
       "imageURL": "https://m.media-amazon.com/images/I/51Fa95YovBL._SL500_.jpg"
     },
     {
@@ -162,7 +155,7 @@
       "category": "Accessories",
       "group": "Launch monitors",
       "asin": "B0GYDPSG58",
-      "price": "$499.98",
+      "price": "$599.98",
       "imageURL": "https://m.media-amazon.com/images/I/41g5vVfrp6L._SL500_.jpg"
     },
     {
@@ -172,7 +165,7 @@
       "category": "Accessories",
       "group": "Launch monitors",
       "asin": "B0FK8M3VLB",
-      "price": "$1,149.00",
+      "price": "$1,299.00",
       "imageURL": "https://m.media-amazon.com/images/I/41369UPCR8L._SL500_.jpg"
     },
     {
@@ -457,7 +450,7 @@
       "category": "Accessories",
       "group": "Tools",
       "asin": "B0DPLC8D3K",
-      "price": "$10.38",
+      "price": "$14.99",
       "imageURL": "https://m.media-amazon.com/images/I/31oAZRyqWbL._SL500_.jpg"
     }
   ],
