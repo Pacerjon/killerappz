@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2027-01-01",
  "packs": [
   {
    "id": "halloween-movies",
@@ -1690,6 +1690,14 @@
     {
      "title": "Palm Springs",
      "year": "2020"
+    },
+    {
+     "title": "People We Meet on Vacation",
+     "year": "2026"
+    },
+    {
+     "title": "Office Romance",
+     "year": "2026"
     }
    ],
    "question": "Which rom-com is better?"
@@ -2052,6 +2060,10 @@
     {
      "title": "Anora",
      "year": "2024"
+    },
+    {
+     "title": "One Battle After Another",
+     "year": "2025"
     }
    ],
    "question": "Which Best Picture winner is better?"
@@ -2760,6 +2772,14 @@
     {
      "title": "Selma",
      "year": "2014"
+    },
+    {
+     "title": "Hamnet",
+     "year": "2025"
+    },
+    {
+     "title": "Wuthering Heights",
+     "year": "2026"
     }
    ],
    "question": "Which movie is better?"
@@ -4440,6 +4460,46 @@
     "title": "The Help",
     "byline": "Kathryn Stockett",
     "year": "2009"
+   },
+   {
+    "title": "The Calamity Club",
+    "byline": "Kathryn Stockett",
+    "year": "2026"
+   },
+   {
+    "title": "Whistler",
+    "byline": "Ann Patchett",
+    "year": "2026"
+   },
+   {
+    "title": "American Hagwon",
+    "byline": "Min Jin Lee",
+    "year": "2026"
+   },
+   {
+    "title": "London Falling",
+    "byline": "Patrick Radden Keefe",
+    "year": "2026"
+   },
+   {
+    "title": "Strangers",
+    "byline": "Belle Burden",
+    "year": "2026"
+   },
+   {
+    "title": "A Court of Splintered Harmony",
+    "byline": "Sarah J. Maas",
+    "year": "2026"
+   },
+   {
+    "title": "The French Illusion",
+    "byline": "John Grisham",
+    "year": "2026"
+   },
+   {
+    "title": "Onyx Storm",
+    "byline": "Rebecca Yarros",
+    "year": "2025"
    }
   ],
   "albums": [
@@ -4767,6 +4827,56 @@
     "title": "Hit Me Hard and Soft",
     "byline": "Billie Eilish",
     "year": "2024"
+   },
+   {
+    "title": "The Life of a Showgirl",
+    "byline": "Taylor Swift",
+    "year": "2025"
+   },
+   {
+    "title": "Debí Tirar Más Fotos",
+    "byline": "Bad Bunny",
+    "year": "2025"
+   },
+   {
+    "title": "I'm the Problem",
+    "byline": "Morgan Wallen",
+    "year": "2025"
+   },
+   {
+    "title": "you seem pretty sad for a girl so in love",
+    "byline": "Olivia Rodrigo",
+    "year": "2026"
+   },
+   {
+    "title": "Kiss All the Time. Disco, Occasionally",
+    "byline": "Harry Styles",
+    "year": "2026"
+   },
+   {
+    "title": "Arirang",
+    "byline": "BTS",
+    "year": "2026"
+   },
+   {
+    "title": "The Romantic",
+    "byline": "Bruno Mars",
+    "year": "2026"
+   },
+   {
+    "title": "Iceman",
+    "byline": "Drake",
+    "year": "2026"
+   },
+   {
+    "title": "Dandelion",
+    "byline": "Ella Langley",
+    "year": "2026"
+   },
+   {
+    "title": "The Great Divide",
+    "byline": "Noah Kahan",
+    "year": "2026"
    }
   ]
  },
@@ -4783,9 +4893,9 @@
     "year": "2024"
    },
    {
-    "title": "Absolute Superman",
-    "byline": "Jason Aaron",
-    "year": "2024"
+    "title": "Amazing Spider-Man",
+    "byline": "Joe Kelly",
+    "year": "2025"
    },
    {
     "title": "Batman",
@@ -4793,19 +4903,14 @@
     "year": "2025"
    },
    {
-    "title": "Amazing Spider-Man",
-    "byline": "Joe Kelly",
-    "year": "2025"
+    "title": "Chainkata",
+    "byline": "Daniel Warren Johnson",
+    "year": "2026"
    },
    {
-    "title": "Absolute Flash",
-    "byline": "Jeff Lemire",
-    "year": "2025"
-   },
-   {
-    "title": "Absolute Green Lantern",
-    "byline": "Al Ewing",
-    "year": "2025"
+    "title": "Absolute Superman",
+    "byline": "Jason Aaron",
+    "year": "2024"
    },
    {
     "title": "Transformers",
