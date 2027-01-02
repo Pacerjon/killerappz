@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01",
-  "pricesAsOf": "2027-01-01T09:52:30-05:00",
+  "updated": "2027-01-02",
+  "pricesAsOf": "2027-01-02T05:42:06-05:00",
   "deal": {
-    "title": "adidas MC80 Golf Shoes",
+    "title": "Bushnell iON Elite Golf GPS Watch",
     "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B0FDSJGVTH?tag=scratchpadgolf-app-20",
-    "category": "Apparel",
-    "group": "Shoes",
-    "asin": "B0FDSJGVTH",
-    "price": "$72.00",
-    "imageURL": "https://m.media-amazon.com/images/I/41of3mOEC3L._SL500_.jpg"
+    "url": "https://www.amazon.com/dp/B0BDMT1X9H?tag=scratchpadgolf-app-20",
+    "category": "Accessories",
+    "group": "Launch monitors",
+    "asin": "B0BDMT1X9H",
+    "price": "$149.99",
+    "imageURL": "https://m.media-amazon.com/images/I/41UtjxEAJiL._SL500_.jpg"
   },
   "article": {
     "title": "Find your 3 to 1 tempo",
@@ -192,7 +192,7 @@
       "category": "Training aids",
       "group": "Training aids",
       "asin": "B001B6CH0S",
-      "price": "$37.45",
+      "price": "$39.99",
       "imageURL": "https://m.media-amazon.com/images/I/41CW-HplPwL._SL500_.jpg"
     },
     {
@@ -230,7 +230,7 @@
       "category": "Clubs",
       "group": "Clubs",
       "asin": "B0DHWJ2H1J",
-      "price": "$172.99",
+      "price": "$175.99",
       "imageURL": "https://m.media-amazon.com/images/I/31u-9IgeLjL._SL500_.jpg"
     },
     {
